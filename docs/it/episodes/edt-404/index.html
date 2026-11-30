@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="https://embracingdigital.org/" />
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Dynamic Title / Meta -->
+    <title>How to Govern GPUs, Agents, and AI Workloads | Embracing Digital Transformation</title>
+    <meta name="description" content="David Williams argues that AI is not simply another workload to absorb; it is a structural change that breaks assumptions baked into decades of infrastructure design. Traditional tools were built for human-paced systems and predictable provisioning. AI agents and LLM-driven workflows consume resources differently, change more quickly, and create governance risks that many enterprises are not equipped to handle. The executive lesson is clear: security, policy, and optimization must be designed into the platform, not added later.">
+    
+    
+    <link rel="canonical" href="https://embracingdigital.org/it/episodes/edt-404/">
+    
+
+    <!-- Preconnect & CSS -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" type="image/x-icon">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="How to Govern GPUs, Agents, and AI Workloads | Embracing Digital Transformation">
+    <meta property="og:description" content="David Williams argues that AI is not simply another workload to absorb; it is a structural change that breaks assumptions baked into decades of infrastructure design. Traditional tools were built for human-paced systems and predictable provisioning. AI agents and LLM-driven workflows consume resources differently, change more quickly, and create governance risks that many enterprises are not equipped to handle. The executive lesson is clear: security, policy, and optimization must be designed into the platform, not added later.">
+    <meta property="og:url" content="https://embracingdigital.org/it/episodes/edt-404/">
+    <meta property="og:image" content="https://embracingdigital.org/it/episodes/edt-404/thumbnail.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Govern GPUs, Agents, and AI Workloads | Embracing Digital Transformation">
+    <meta name="twitter:description" content="David Williams argues that AI is not simply another workload to absorb; it is a structural change that breaks assumptions baked into decades of infrastructure design. Traditional tools were built for human-paced systems and predictable provisioning. AI agents and LLM-driven workflows consume resources differently, change more quickly, and create governance risks that many enterprises are not equipped to handle. The executive lesson is clear: security, policy, and optimization must be designed into the platform, not added later.">
+    <meta name="twitter:image" content="https://embracingdigital.org/it/episodes/edt-404/thumbnail.png">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P4XHVE79DL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-P4XHVE79DL');
+    </script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"Organization",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "logo":"https://embracingdigital.org/images/logo.png",
+            "sameAs":[
+                "https://www.youtube.com/@embracingdigital",
+                "https://www.linkedin.com/company/embracingdigital"
+            ]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"WebSite",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "potentialAction":{
+                "@type":"SearchAction",
+                "target":"https://embracingdigital.org/it/search.html?query={query}",
+                "query-input":"required name=query"
+            }
+        }
+    </script>
+</head>
+
+<body>
+<header class="site-header" role="banner">
+    <div class="header-inner">
+        <!-- Brand -->
+        <div class="brand">
+            <a class="brand-link" href="/it/home/" aria-label="Embracing Digital home">
+                <img src="/images/logo.png" alt="Embracing Digital Transformation logo" class="site-icon">
+                <span class="brand-text">Embracing Digital</span>
+            </a>
+        </div>
+    </div>
+
+    <nav id="primary-nav" aria-label="Primary">
+        <!-- Main nav (left) -->
+        <ul class="nav-main">
+            <li>
+                <a href="/it/home/"
+                >
+                Home
+                </a>
+            </li>
+
+            <!-- Guidance (Shows / weekly arc) -->
+            <li class="dropdown">
+                <a href="/it/shows/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Guidance
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/it/briefs/">
+                            Briefings (EDTW)
+                            <small class="nav-note">What changed</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/episodes/">
+                            Interviews (EDT)
+                            <small class="nav-note">How others did it</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/briefs/deepdives.html">
+                            Architectural Deep Dives
+                            <small class="nav-note">What to do next</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- Learn (Documentation / learning library) -->
+            <li class="dropdown">
+                <a href="/it/digital-transformation/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Learn
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/">
+                            Digital Transformation
+                            <small class="nav-note">Overview</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/pillars/">
+                            Pillars
+                            <small class="nav-note">AI, Cyber, Data, Edge, Computing, Comms</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/odxa/">
+                            ODXA
+                            <small class="nav-note">Domains &amp; mappings</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/whitepapers/">
+                            Whitepapers
+                            <small class="nav-note">Monthly canonical synthesis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/articles/">
+                            Articles
+                            <small class="nav-note">Explainers &amp; analysis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/lectures/">
+                            Lectures (DTA)
+                            <small class="nav-note">Learning series</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/it/intelligence/"
+                >
+                Intelligence
+                </a>
+            </li>
+
+            <!-- Community -->
+            <li class="dropdown">
+                <a href="/it/community.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Community
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/it/community.html">Community</a></li>
+                    <li role="none"><a role="menuitem" href="/it/newsletter.html">Newsletter</a></li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.patreon.com/embracingdigital" target="_blank" rel="noopener">
+                            Patreon
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.linkedin.com/company/embracing-digital-transformation" target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- About (also holds Sponsors + Shop to keep top-level count low) -->
+            <li class="dropdown">
+                <a href="/it/about.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                About
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/it/about.html">About</a></li>
+                    <li role="none"><a role="menuitem" href="/it/host.html">Host</a></li>
+                    <li role="none"><a role="menuitem" href="/it/sponsors/">Sponsors</a></li>
+                    <li role="none"><a role="menuitem" href="https://6704f0-2.myshopify.com/" target="_blank" rel="noopener">Shop</a></li>
+                </ul>
+            </li>
+
+            <!-- Search -->
+            <li>
+                <a href="/it/search.html"
+                >
+                Search
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="/it/">Home</a></li>
+        <li><a href="/it/episodes/">Episodes</a></li>
+        <li aria-current="page">Episode 404: How to Govern GPUs, Agents, and AI Workloads</li>
+    </ol>
+</nav>
+
+<main id="main" role="main">
+    <article class="episode-container" itemscope itemtype="https://schema.org/PodcastEpisode">
+
+        <header id="one-episode">
+            
+                <link itemprop="url" href="https://embracingdigital.org/it/episodes/edt-404/">
+                <meta itemprop="mainEntityOfPage" content="https://embracingdigital.org/it/episodes/edt-404/"/>
+            
+
+            <h1 id="episode-title" itemprop="name">
+                <span class="episode-number">Episode 404</span>
+                <span class="episode-title">How to Govern GPUs, Agents, and AI Workloads</span>
+            </h1>
+
+            <p class="episode-meta">
+                
+                    <time datetime="2026-11-24" itemprop="datePublished">2026-11-24</time>
+                
+                <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <meta itemprop="name" content="Dr. Darren Pulsipher">
+          Hosted by <span class="host-name">Dr. Darren Pulsipher</span>
+        </span>
+            </p>
+            <meta itemprop="episodeNumber" content="404"/>
+            <meta itemprop="inLanguage" content="it"/>
+        </header>
+
+        
+
+        <div id="episode-media" data-release-date="2026-11-24" data-publication-status="">
+            
+                <section class="video-container" aria-label="Watch the episode"
+                         itemprop="associatedMedia" itemscope itemtype="https://schema.org/VideoObject"
+                         >
+                    <meta itemprop="name" content="How to Govern GPUs, Agents, and AI Workloads Video">
+                    <meta itemprop="embedUrl" content="https://www.youtube.com/embed/watch?v=D4YhgFR_kyY">
+                    <iframe
+                            width="auto"
+                            height="auto"
+                            src="https://www.youtube.com/embed/watch?v=D4YhgFR_kyY"
+                            title="How to Govern GPUs, Agents, and AI Workloads Video"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen
+                    ></iframe>
+                </section>
+            
+
+            
+                <section class="podcast-container" aria-label="Listen to this episode"
+                         itemprop="associatedMedia" itemscope itemtype="https://schema.org/AudioObject"
+                         >
+                    <meta itemprop="name" content="How to Govern GPUs, Agents, and AI Workloads Audio">
+                    <meta itemprop="contentUrl" content="https://share.transistor.fm/s/94f29981">
+                    <iframe
+                            width="100%"
+                            height="180"
+                            frameborder="0"
+                            scrolling="no"
+                            src="https://share.transistor.fm/e/94f29981"
+                            title="How to Govern GPUs, Agents, and AI Workloads Audio"
+                            loading="lazy"
+                    ></iframe>
+
+                    <p class="listen-note">
+                        Explore more in the <a href="/it/episodes/">episode archive</a>.
+                    </p>
+                </section>
+            
+
+            
+        </div>
+
+        <section class="show-summary" aria-label="Episode summary" itemprop="description">
+            <h2>Summary</h2>
+            <p>David Williams argues that AI is not simply another workload to absorb; it is a structural change that breaks assumptions baked into decades of infrastructure design. Traditional tools were built for human-paced systems and predictable provisioning. AI agents and LLM-driven workflows consume resources differently, change more quickly, and create governance risks that many enterprises are not equipped to handle. The executive lesson is clear: security, policy, and optimization must be designed into the platform, not added later.</p>
+
+
+            
+            <nav class="tags" aria-label="Tags">
+                
+                <a href="../../it/search.html?query=AI%20infrastructure%20governance"
+                   itemprop="keywords">AI infrastructure governance</a>
+                
+                <a href="../../it/search.html?query=GPU%20optimization"
+                   itemprop="keywords">GPU optimization</a>
+                
+                <a href="../../it/search.html?query=agentic%20AI"
+                   itemprop="keywords">agentic AI</a>
+                
+                <a href="../../it/search.html?query=federated%20compute"
+                   itemprop="keywords">federated compute</a>
+                
+                <a href="../../it/search.html?query=enterprise%20infrastructure"
+                   itemprop="keywords">enterprise infrastructure</a>
+                
+                <a href="../../it/search.html?query=change%20management"
+                   itemprop="keywords">change management</a>
+                
+                <a href="../../it/search.html?query=hybrid%20cloud"
+                   itemprop="keywords">hybrid cloud</a>
+                
+                <a href="../../it/search.html?query=edge%20computing"
+                   itemprop="keywords">edge computing</a>
+                
+            </nav>
+            
+
+            
+            <div class="guests" aria-label="Guests">
+                
+                <span itemprop="actor" itemscope itemtype="https://schema.org/Person">
+              <a href="/it/guests/david-williams/" itemprop="url">
+                <span itemprop="name">David Williams</span>
+              </a>
+            </span>
+                
+            </div>
+            
+        </section>
+
+        <section class="show-notes" aria-label="Show notes">
+            <h1>AI Is Changing Infrastructure Faster Than Governance Can Keep Up</h1>
+<p>The rise of generative AI is not just another technology cycle. It is pushing infrastructure teams, security leaders, and business executives into a new operating model where compute demand is less predictable, more autonomous, and harder to govern with traditional tools. What makes this moment different is that AI does not simply consume resources when a person clicks “run.” It can continue to learn, request more capacity, and trigger actions at machine speed.</p>
+<p>That shift is forcing leaders to rethink assumptions that worked for decades. Data centers, cloud platforms, edge environments, and now AI workloads all have different economics and different control requirements. The challenge is no longer simply where to run workloads. It is how to keep them secure, efficient, and manageable when the workload itself is increasingly making decisions.</p>
+<h2>From Virtualization to AI: A Familiar Pattern, with a New Twist</h2>
+<p>David Williams has seen major infrastructure shifts before: clustering, virtualization, cloud, and edge computing. Each wave made technology easier to consume, but also introduced another layer of complexity. Virtualization pooled compute and storage into shared resources. Cloud made infrastructure feel elastic and on demand. Edge pushed intelligence closer to the source of data, whether in a store, a device, or a local site.</p>
+<p>AI is different because it changes the relationship between users and infrastructure. Traditional software executes code written by people, usually against a known outcome. AI, especially large language models and agents, can generate code, recommend actions, and interact with systems in ways that are not fully visible to the people using them. That makes the environment harder to predict and harder to control with the old playbook.</p>
+<p>Williams also points out that organizations rarely get to throw away the previous generation of technology. Banks, manufacturers, insurers, and most large enterprises still run a mix of on-premises systems, cloud services, virtualized platforms, and edge deployments. AI has arrived on top of all of that, not after it. That means leaders are now managing a layered estate, not a clean replacement cycle.</p>
+<h2>Why AI Makes Infrastructure Governance Harder</h2>
+<p>One of the biggest differences with AI is that it behaves like a living system rather than a fixed program. A model learns over time, consumes resources continuously, and often interacts with endpoints, people, and other agents. That means it can keep changing even after deployment. In practical terms, production is no longer a stable endpoint; it is part of the learning loop.</p>
+<p>That creates a serious governance problem. If an AI system is making hundreds of changes a second, a human approval process cannot keep up. Williams argues that change management must become tightly connected to the systems that do the actual work. Security and policy cannot be bolted on afterward. They need to be built into the infrastructure layer itself.</p>
+<p>This is where many organizations are exposed. Traditional tools were built to provision systems, not to optimize GPU usage, monitor AI behavior, or govern autonomous agents. GPUs, or graphics processing units, are especially important because AI workloads rely on them heavily. Yet many enterprises are underutilizing these expensive resources, even while facing shortages and supply constraints.</p>
+<h2>The Next Model Looks Federated, Not Centralized</h2>
+<p>The emerging answer, according to Williams, is not a single giant platform or a fully decentralized free-for-all. It is federation: a model where organizations can share, allocate, and monetize compute across environments. That could mean cloud, on-premises systems, edge sites, or some combination of all three. The key is being able to see capacity, control access, and direct workloads intelligently.</p>
+<p>This is a major shift in how infrastructure should be thought about. Instead of treating the data center as an overhead cost, organizations may begin to see compute as a shared asset that can create value. That idea is not new in principle. Amazon Web Services grew out of Amazon’s own need to smooth out expensive peaks in demand. But AI raises the stakes because it is far more resource-hungry and far less predictable.</p>
+<p>Williams also warns that agentic AI will accelerate this pressure. Agents can generate other agents, request more compute, and operate with much more autonomy than humans. That means the real challenge is not just technical scale. It is designing infrastructure that can enforce policy, optimize resources, and maintain control while machine-driven workloads expand.</p>
+<p>The bottom line is simple: AI is exposing weaknesses in infrastructure architecture that have been ignored for years. Organizations that want to move safely will need governance built into the platform, not layered on later. To hear the full conversation, listen to the complete discussion with David Williams.</p>
+
+        </section>
+
+        
+
+    </article>
+</main>
+
+<!-- Structured Data -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "@id": "https://embracingdigital.org/it/episodes/#series",
+  "name": "Embracing Digital Transformation",
+  "url": "https://embracingdigital.org/it/episodes/",
+  "inLanguage": "it",
+  "description": "A podcast about the digital transformation of the world.",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://embracingdigital.org/#org",
+    "name": "Embracing Digital Transformation",
+    "url": "https://embracingdigital.org",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://embracingdigital.org/images/logo.png",
+      "width": 512,
+      "height": 512
+    }
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "@id": "https://embracingdigital.org/it/episodes/edt-404/#episode",
+  "url": "https://embracingdigital.org/it/episodes/edt-404/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://embracingdigital.org/it/episodes/edt-404/"
+  },
+  "name": "How to Govern GPUs, Agents, and AI Workloads",
+  "episodeNumber": 404,
+  "datePublished": "2026-11-24",
+  "inLanguage": "it",
+  "description": "David Williams argues that AI is not simply another workload to absorb; it is a structural change that breaks assumptions baked into decades of infrastructure design. Traditional tools were built for human-paced systems and predictable provisioning. AI agents and LLM-driven workflows consume resourc",
+  "partOfSeries": {
+    "@id": "https://embracingdigital.org/it/episodes/#series"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://embracingdigital.org/it/episodes/edt-404/thumbnail.png"
+  },
+  "associatedMedia": [
+    {
+      "@type": "VideoObject",
+      "name": "How to Govern GPUs, Agents, and AI Workloads Video",
+      "embedUrl": "https://www.youtube.com/embed/watch?v=D4YhgFR_kyY"
+    },
+    {
+      "@type": "AudioObject",
+      "name": "How to Govern GPUs, Agents, and AI Workloads Audio",
+      "contentUrl": "https://share.transistor.fm/s/94f29981"
+    }
+  ],
+  "actor": [
+    {
+      "@type": "Person",
+      "name": "David Williams",
+      "url": "https://embracingdigital.org/it/guests/david-williams/"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://embracingdigital.org/it/home/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Episodes",
+      "item": "https://embracingdigital.org/it/episodes/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Govern GPUs, Agents, and AI Workloads",
+      "item": "https://embracingdigital.org/it/episodes/edt-404/"
+    }
+  ]
+}</script>
+
+<footer id="footer">
+    <div class="footer-content">
+        <p>Copyright &copy; <span id="y"></span> Paidar Productions LLC</p>
+        <p>All rights reserved</p>
+    </div>
+</footer>
+
+<script>
+    // year
+    (function(){ var y=document.getElementById('y'); if(y){ y.textContent = new Date().getFullYear(); } })();
+
+    const nav = document.querySelector('nav#primary-nav');
+    if (nav) {
+        // Dropdowns: tap/click + keyboard
+        document.querySelectorAll('li.dropdown > a').forEach(link => {
+            const li = link.parentElement;
+            const submenu = li.querySelector('.dropdown-menu');
+
+            link.addEventListener('click', (e) => {
+                if (!submenu) return;
+                e.preventDefault();
+
+                // close others
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    if (a !== link) {
+                        a.setAttribute('aria-expanded', 'false');
+                        a.parentElement.classList.remove('open');
+                    }
+                });
+
+                const isOpen = li.classList.toggle('open');
+                link.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            link.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') { e.preventDefault(); submenu?.querySelector('a')?.focus(); }
+                if (e.key === 'Escape')    { li.classList.remove('open'); link.setAttribute('aria-expanded','false'); link.focus(); }
+            });
+        });
+
+        // Close dropdowns on outside click
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('nav')) {
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    a.setAttribute('aria-expanded','false');
+                    a.parentElement.classList.remove('open');
+                });
+            }
+        });
+    }
+</script>
+

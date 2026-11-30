@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="https://embracingdigital.org/" />
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Dynamic Title / Meta -->
+    <title>AI Accountability, Breaches, and Edge Security | Embracing Digital This Week</title>
+    <meta name="description" content="AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Busin...">
+    
+    
+    <link rel="canonical" href="https://embracingdigital.org/en/briefs/edw-194/">
+    
+
+    <!-- Preconnect & CSS -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" type="image/x-icon">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Accountability, Breaches, and Edge Security | Embracing Digital This Week">
+    <meta property="og:description" content="AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Busin...">
+    <meta property="og:url" content="https://embracingdigital.org/en/briefs/edw-194/">
+    <meta property="og:image" content="https://embracingdigital.org/images/logo.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Accountability, Breaches, and Edge Security | Embracing Digital This Week">
+    <meta name="twitter:description" content="AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Busin...">
+    <meta name="twitter:image" content="https://embracingdigital.org/images/logo.png">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P4XHVE79DL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-P4XHVE79DL');
+    </script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"Organization",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "logo":"https://embracingdigital.org/images/logo.png",
+            "sameAs":[
+                "https://www.youtube.com/@embracingdigital",
+                "https://www.linkedin.com/company/embracingdigital"
+            ]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"WebSite",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "potentialAction":{
+                "@type":"SearchAction",
+                "target":"https://embracingdigital.org/en/search.html?query={query}",
+                "query-input":"required name=query"
+            }
+        }
+    </script>
+</head>
+
+<body>
+<header class="site-header" role="banner">
+    <div class="header-inner">
+        <!-- Brand -->
+        <div class="brand">
+            <a class="brand-link" href="/en/home/" aria-label="Embracing Digital home">
+                <img src="/images/logo.png" alt="Embracing Digital Transformation logo" class="site-icon">
+                <span class="brand-text">Embracing Digital</span>
+            </a>
+        </div>
+    </div>
+
+    <nav id="primary-nav" aria-label="Primary">
+        <!-- Main nav (left) -->
+        <ul class="nav-main">
+            <li>
+                <a href="/en/home/"
+                >
+                Home
+                </a>
+            </li>
+
+            <!-- Guidance (Shows / weekly arc) -->
+            <li class="dropdown">
+                <a href="/en/shows/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Guidance
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/en/briefs/">
+                            Briefings (EDTW)
+                            <small class="nav-note">What changed</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/episodes/">
+                            Interviews (EDT)
+                            <small class="nav-note">How others did it</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/briefs/deepdives.html">
+                            Architectural Deep Dives
+                            <small class="nav-note">What to do next</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- Learn (Documentation / learning library) -->
+            <li class="dropdown">
+                <a href="/en/digital-transformation/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Learn
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/">
+                            Digital Transformation
+                            <small class="nav-note">Overview</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/pillars/">
+                            Pillars
+                            <small class="nav-note">AI, Cyber, Data, Edge, Computing, Comms</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/odxa/">
+                            ODXA
+                            <small class="nav-note">Domains &amp; mappings</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/whitepapers/">
+                            Whitepapers
+                            <small class="nav-note">Monthly canonical synthesis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/articles/">
+                            Articles
+                            <small class="nav-note">Explainers &amp; analysis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/lectures/">
+                            Lectures (DTA)
+                            <small class="nav-note">Learning series</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/en/intelligence/"
+                >
+                Intelligence
+                </a>
+            </li>
+
+            <!-- Community -->
+            <li class="dropdown">
+                <a href="/en/community.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Community
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/en/community.html">Community</a></li>
+                    <li role="none"><a role="menuitem" href="/en/newsletter.html">Newsletter</a></li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.patreon.com/embracingdigital" target="_blank" rel="noopener">
+                            Patreon
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.linkedin.com/company/embracing-digital-transformation" target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- About (also holds Sponsors + Shop to keep top-level count low) -->
+            <li class="dropdown">
+                <a href="/en/about.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                About
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/en/about.html">About</a></li>
+                    <li role="none"><a role="menuitem" href="/en/host.html">Host</a></li>
+                    <li role="none"><a role="menuitem" href="/en/sponsors/">Sponsors</a></li>
+                    <li role="none"><a role="menuitem" href="https://6704f0-2.myshopify.com/" target="_blank" rel="noopener">Shop</a></li>
+                </ul>
+            </li>
+
+            <!-- Search -->
+            <li>
+                <a href="/en/search.html"
+                >
+                Search
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main id="content" class="brief-editorial">
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/briefs/">Embracing Digital This Week</a></li>
+            <li aria-current="page">AI Accountability, Breaches, and Edge Security | EDTW #194</li>
+        </ol>
+    </nav>
+
+    <!-- HERO -->
+    <section class="brief-hero">
+        <div class="brief-hero-main">
+            <h1>
+                Embracing Digital This Week
+                <span class="brief-date">— AI Accountability, Breaches, and Edge Security | EDTW #194</span>
+            </h1>
+
+            <!-- At a glance / summary -->
+            <div class="brief-glance">
+                
+                    <p>AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Busin...</p>
+
+                
+            </div>
+
+            <!-- CTAs -->
+            <div class="brief-ctas">
+                
+                    <a class="listen-now" href="https://youtu.be/dL3Zgvz1fJA" target="_blank" rel="noopener">
+                        Watch Now
+                    </a>
+                
+                
+                    <a class="listen-now" href="https://share.transistor.fm/s/f4f0960b" target="_blank" rel="noopener">
+                        Listen Now
+                    </a>
+                
+                <a class="listen-now" href="en/newsletter.html"></a>
+                <a class="listen-now" href="en/community.html"></a>
+            </div>
+            <!-- Chips: prefer explicit tags, otherwise pillar anchors -->
+            
+        </div>
+        <div class="brief-hero-side" aria-label="Episode media">
+            
+                <div class="media-item media-video" aria-label="Episode media">
+                    
+                        <div class="video-embed">
+                            
+
+                            <iframe width="560" height="315"
+                                    src="https://www.youtube.com/embed/dL3Zgvz1fJA"
+                                    title="YouTube video player" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                </div>
+                
+
+                
+                    <div class="media-item media-audio">
+                        <div class="audio-embed">
+                            
+                            <iframe
+                                    width="100%"
+                                    height="180"
+                                    frameborder="0"
+                                    scrolling="no"
+                                    src="https://share.transistor.fm/e/f4f0960b"
+                                    title="Embracing Digital This Week audio"
+                                    loading="lazy"
+                            ></iframe>
+
+                        </div>
+                        <!-- brief.listen_embed can be the HTML Transistor.fm gives you -->
+                        
+                    </div>
+                
+        </div>
+        
+        </div>
+    </section>
+
+    
+        <article class="brief-episode-article">
+            <h1>AI Accountability, Breaches, and Edge Security</h1>
+<h2>Top Stories</h2>
+<h3>AI scrutiny grows as accountability gaps widen</h3>
+<p>AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Business leaders may be driving through fast-changing terrain here, but the route still needs guardrails. Better accountability will determine whether AI scales safely across industries and public services.</p>
+<h3>Cyberattacks Keep Pressuring Government and Enterprise Systems</h3>
+<p>Another wave of breaches is testing how resilient critical digital operations really are. Reports point to incidents affecting Air Force cloud systems, U.S. intelligence agencies, and SAP’s source code environment. Some critical functions appear to remain intact, but exposed data and stolen code raise the stakes. For leaders, the lesson is clear: resilience, segmentation, and rapid response remain central to digital transformation.</p>
+<h3>Edge AI Gets Smarter, Faster, and Leaner</h3>
+<p>New hardware-aware chip design is cutting edge AI inference latency and energy use for IoT systems. That matters as more devices must process data locally instead of sending everything to the cloud. It also supports real-time decisions in settings where bandwidth is limited or connectivity is unreliable. For companies deploying connected products, better edge efficiency can lower costs, improve responsiveness, and expand where digital services can run.</p>
+<h2>Pillar Briefs</h2>
+<h2>Artificial Intelligence</h2>
+<h3>AI scrutiny grows as accountability gaps widen</h3>
+<p>AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Business leaders may be driving through fast-changing terrain here, but the route still needs guardrails. Better accountability will determine whether AI scales safely across industries and public services.</p>
+<p><img src="images/artificial-intelligence-1.png" alt="AI scrutiny grows as accountability gaps widen"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.ocregister.com/2026/11/29/the-real-threat-of-ai-isnt-the-apocalypse-its-lack-of-accountability/">https://www.ocregister.com/2026/11/29/the-real-threat-of-ai-isnt-the-apocalypse-its-lack-of-accountability/</a></li>
+</ul>
+<h3>AI reshapes shopping as holiday demand shifts</h3>
+<p>Artificial intelligence is changing how consumers browse, compare, and buy, especially during peak shopping periods. Retailers are using AI to improve search, recommendations, and promotions, while shoppers increasingly expect faster, more personal experiences. The competitive edge is now in how well companies connect data to action. Even on a long stretch with little signal, the business case is clear. AI is becoming a core tool for sales growth and customer engagement.</p>
+<p><img src="images/artificial-intelligence-2.png" alt="AI reshapes shopping as holiday demand shifts"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html">https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html</a></li>
+</ul>
+<h3>AI tools add pressure to critical infrastructure security</h3>
+<p>AI is being used to probe, defend, and monitor sensitive systems, including in highly regulated sectors. That raises the stakes for encryption, access control, and incident response. It also means organizations need better visibility into how data moves across their networks. The landscape may look quiet from the road, but the digital environment is anything but. Stronger AI security practices are becoming essential to business continuity and public trust.</p>
+<p><img src="images/artificial-intelligence-3.png" alt="AI tools add pressure to critical infrastructure security"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</a></li>
+</ul>
+<h2>Cybersecurity</h2>
+<h3>Cyberattacks Keep Pressuring Government and Enterprise Systems</h3>
+<p>Another wave of breaches is testing how resilient critical digital operations really are. Reports point to incidents affecting Air Force cloud systems, U.S. intelligence agencies, and SAP’s source code environment. Some critical functions appear to remain intact, but exposed data and stolen code raise the stakes. For leaders, the lesson is clear: resilience, segmentation, and rapid response remain central to digital transformation.</p>
+<p><img src="images/cybersecurity-1.png" alt="Cyberattacks Keep Pressuring Government and Enterprise Systems"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/">https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/</a></li>
+<li><a href="https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/">https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/</a></li>
+<li><a href="https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/">https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/</a></li>
+</ul>
+<h3>AI Leaders Face Growing Questions Over Data Exposure</h3>
+<p>A new set of findings suggests personal data exposure is not limited to one platform or one company. Researchers say all 75 AI leaders they studied showed some level of exposure, underscoring how quickly sensitive information can spread across modern digital ecosystems. As teams push ahead on AI adoption, governance and access controls need to travel with innovation. That matters because trust is now a core business asset.</p>
+<p><img src="images/cybersecurity-2.png" alt="AI Leaders Face Growing Questions Over Data Exposure"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/">https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/</a></li>
+</ul>
+<h3>Security Teams Must Protect Code, Data, and Reputation</h3>
+<p>The latest cybersecurity headlines show a familiar pattern: attackers want valuable information, not just disruption. Whether the target is source code, unclassified government data, or personal details in AI systems, the business impact can spread fast. Even far from the noise of the office, the takeaway stays the same. Organizations need stronger monitoring, tighter identity controls, and better incident readiness to support growth.</p>
+<p><img src="images/cybersecurity-3.png" alt="Security Teams Must Protect Code, Data, and Reputation"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/">https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/</a></li>
+<li><a href="https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg">https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg</a></li>
+<li><a href="https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/">https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/</a></li>
+<li><a href="https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/">https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/</a></li>
+<li><a href="https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/">https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/</a></li>
+</ul>
+<h2>Edge Computing</h2>
+<h3>Edge AI Gets Smarter, Faster, and Leaner</h3>
+<p>New hardware-aware chip design is cutting edge AI inference latency and energy use for IoT systems. That matters as more devices must process data locally instead of sending everything to the cloud. It also supports real-time decisions in settings where bandwidth is limited or connectivity is unreliable. For companies deploying connected products, better edge efficiency can lower costs, improve responsiveness, and expand where digital services can run.</p>
+<p><img src="images/edge-computing-1.png" alt="Edge AI Gets Smarter, Faster, and Leaner"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://bioengineer.org/hardware-aware-edge-ai-chip-framework-cuts-iot-inference-latency-and-energy-use/">https://bioengineer.org/hardware-aware-edge-ai-chip-framework-cuts-iot-inference-latency-and-energy-use/</a></li>
+</ul>
+<h3>Medical IoT Interoperability Moves to the Forefront</h3>
+<p>Healthcare leaders are focusing on interoperability as connected medical devices spread across hospitals and clinics. Systems still struggle to share data cleanly across vendors, platforms, and workflows. That creates friction for clinicians and IT teams. The challenge is growing as edge devices push more monitoring and automation closer to patients. Solving it can improve care coordination, reduce integration costs, and strengthen the digital backbone of health operations.</p>
+<p><img src="images/edge-computing-2.png" alt="Medical IoT Interoperability Moves to the Forefront"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.iotinsider.com/industries/healthcare/why-interoperability-is-becoming-the-next-challenge-for-medical-iot/">https://www.iotinsider.com/industries/healthcare/why-interoperability-is-becoming-the-next-challenge-for-medical-iot/</a></li>
+</ul>
+<h3>IoT Security Risks Grow as Devices Multiply</h3>
+<p>Security concerns are rising as connected devices expand into homes, factories, and critical infrastructure. Researchers and threat analysts warn that weakly protected IoT hardware can become an entry point for larger attacks, including self-propagating malware. The risk is no longer theoretical. As edge networks grow more distributed, every device becomes part of the attack surface. Stronger device security is essential for trust, resilience, and sustainable digital transformation.</p>
+<p><img src="images/edge-computing-3.png" alt="IoT Security Risks Grow as Devices Multiply"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://arstechnica.com/security/2026/10/anthropic-warns-small-ai-models-could-self-replicate-through-iot-devices/">https://arstechnica.com/security/2026/10/anthropic-warns-small-ai-models-could-self-replicate-through-iot-devices/</a></li>
+<li><a href="https://alvinology.com/media-outreach/2026/11/25/504156/the-heat-is-on-attacks-on-refrigerators-and-the-growing-risks-of-insecure-iot/">https://alvinology.com/media-outreach/2026/11/25/504156/the-heat-is-on-attacks-on-refrigerators-and-the-growing-risks-of-insecure-iot/</a></li>
+</ul>
+<h2>Embracing Digital Transformation</h2>
+<h3>AI governance and cybersecurity top this week’s digital transformation agenda</h3>
+<p>This week’s Embracing Digital Transformation episodes converged on a common message: enterprises cannot treat emerging technologies as plug-ins to existing systems. In one discussion, AI agents and GPU-heavy workloads were described as a structural shift that breaks assumptions built for predictable, human-paced infrastructure, with governance, policy, and access controls needing to be designed into the platform from the start. In the other, the case was made that quantum-resilient security begins with stronger entropy and hardware-rooted identity, underscoring that security architecture must become more agile and verifiable as compute models change.</p>
+<p>Those themes align with this week’s news brief, which highlighted growing concerns over AI accountability gaps, AI-related data exposure, and cyber incidents affecting government and enterprise systems. The reporting points to the same operational conclusion: as AI moves deeper into daily work and attackers continue to probe critical systems, organizations need tighter oversight, stronger monitoring, and more resilient controls to keep digital transformation on track.</p>
+<p>The broader trend is that innovation and risk are advancing together. Whether the issue is AI governance, encryption, or infrastructure hardening, the source material suggests that leaders will need to modernize security and operational practices at the same pace they adopt new tools.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://share.transistor.fm/s/94f29981">https://share.transistor.fm/s/94f29981</a></li>
+<li><a href="https://embracingdigital.org/en/episodes/edt-404/">https://embracingdigital.org/en/episodes/edt-404/</a></li>
+<li><a href="https://share.transistor.fm/s/7419bec7">https://share.transistor.fm/s/7419bec7</a></li>
+<li><a href="https://embracingdigital.org/en/episodes/edt-403/">https://embracingdigital.org/en/episodes/edt-403/</a></li>
+<li><a href="https://www.ocregister.com/2026/11/29/the-real-threat-of-ai-isnt-the-apocalypse-its-lack-of-accountability/">https://www.ocregister.com/2026/11/29/the-real-threat-of-ai-isnt-the-apocalypse-its-lack-of-accountability/</a></li>
+<li><a href="https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/">https://www.cybersecurity-insiders.com/vanishid-research-reveals-personal-data-exposure-across-all-75-ai-leaders-studied/</a></li>
+<li><a href="https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/">https://abc7ny.com/amp/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159/</a></li>
+<li><a href="https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/">https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/</a></li>
+<li><a href="https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/">https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/</a></li>
+</ul>
+
+        </article>
+    
+</main>
+
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "AI Accountability, Breaches, and Edge Security",
+  "description": "AI is moving deeper into daily operations, and regulators are paying closer attention. A growing concern is not dramatic failure, but weak oversight when systems make decisions nobody fully tracks. That matters for privacy, security, and trust. Busin...",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://embracingdigital.org/en/briefs/edw-194/"
+  },
+  "url": "https://embracingdigital.org/en/briefs/edw-194/",
+  "datePublished": "2026-11-30",
+  "inLanguage": "en",
+  "image": "https://embracingdigital.org/en/briefs/edw-194/thumbnail.png",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Embracing Digital Transformation",
+    "url": "https://embracingdigital.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://embracingdigital.org/images/logo.png"
+    }
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://embracingdigital.org/en/home/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Embracing Digital This Week",
+      "item": "https://embracingdigital.org/en/briefs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AI Accountability, Breaches, and Edge Security",
+      "item": "https://embracingdigital.org/en/briefs/edw-194/"
+    }
+  ]
+}</script>
+
+<footer id="footer">
+    <div class="footer-content">
+        <p>Copyright &copy; <span id="y"></span> Paidar Productions LLC</p>
+        <p>All rights reserved</p>
+    </div>
+</footer>
+
+<script>
+    // year
+    (function(){ var y=document.getElementById('y'); if(y){ y.textContent = new Date().getFullYear(); } })();
+
+    const nav = document.querySelector('nav#primary-nav');
+    if (nav) {
+        // Dropdowns: tap/click + keyboard
+        document.querySelectorAll('li.dropdown > a').forEach(link => {
+            const li = link.parentElement;
+            const submenu = li.querySelector('.dropdown-menu');
+
+            link.addEventListener('click', (e) => {
+                if (!submenu) return;
+                e.preventDefault();
+
+                // close others
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    if (a !== link) {
+                        a.setAttribute('aria-expanded', 'false');
+                        a.parentElement.classList.remove('open');
+                    }
+                });
+
+                const isOpen = li.classList.toggle('open');
+                link.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            link.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') { e.preventDefault(); submenu?.querySelector('a')?.focus(); }
+                if (e.key === 'Escape')    { li.classList.remove('open'); link.setAttribute('aria-expanded','false'); link.focus(); }
+            });
+        });
+
+        // Close dropdowns on outside click
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('nav')) {
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    a.setAttribute('aria-expanded','false');
+                    a.parentElement.classList.remove('open');
+                });
+            }
+        });
+    }
+</script>
+
