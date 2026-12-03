@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="https://embracingdigital.org/" />
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Dynamic Title / Meta -->
+    <title>How to Secure AI Agents Without Trusting Them | Embracing Digital Transformation</title>
+    <meta name="description" content="This conversation is about more than security tooling. It is about a structural shift in how enterprises must govern software that can plan, negotiate, and act on its own. Yael Fainaro argues that AI agents introduce a new risk model because they move faster than humans, operate at scale, and can attempt actions that exceed their intended authority. The practical implication is clear: leaders need architectures that enforce policy at the point of execution, not just at login. That means rethinking credentials, logging, and trust boundaries while using AI itself to improve productivity and defense.">
+    
+    
+    <link rel="canonical" href="https://embracingdigital.org/it/episodes/edt-406/">
+    
+
+    <!-- Preconnect & CSS -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" type="image/x-icon">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="How to Secure AI Agents Without Trusting Them | Embracing Digital Transformation">
+    <meta property="og:description" content="This conversation is about more than security tooling. It is about a structural shift in how enterprises must govern software that can plan, negotiate, and act on its own. Yael Fainaro argues that AI agents introduce a new risk model because they move faster than humans, operate at scale, and can attempt actions that exceed their intended authority. The practical implication is clear: leaders need architectures that enforce policy at the point of execution, not just at login. That means rethinking credentials, logging, and trust boundaries while using AI itself to improve productivity and defense.">
+    <meta property="og:url" content="https://embracingdigital.org/it/episodes/edt-406/">
+    <meta property="og:image" content="https://embracingdigital.org/it/episodes/edt-406/thumbnail.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Secure AI Agents Without Trusting Them | Embracing Digital Transformation">
+    <meta name="twitter:description" content="This conversation is about more than security tooling. It is about a structural shift in how enterprises must govern software that can plan, negotiate, and act on its own. Yael Fainaro argues that AI agents introduce a new risk model because they move faster than humans, operate at scale, and can attempt actions that exceed their intended authority. The practical implication is clear: leaders need architectures that enforce policy at the point of execution, not just at login. That means rethinking credentials, logging, and trust boundaries while using AI itself to improve productivity and defense.">
+    <meta name="twitter:image" content="https://embracingdigital.org/it/episodes/edt-406/thumbnail.png">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P4XHVE79DL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-P4XHVE79DL');
+    </script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"Organization",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "logo":"https://embracingdigital.org/images/logo.png",
+            "sameAs":[
+                "https://www.youtube.com/@embracingdigital",
+                "https://www.linkedin.com/company/embracingdigital"
+            ]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"WebSite",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "potentialAction":{
+                "@type":"SearchAction",
+                "target":"https://embracingdigital.org/it/search.html?query={query}",
+                "query-input":"required name=query"
+            }
+        }
+    </script>
+</head>
+
+<body>
+<header class="site-header" role="banner">
+    <div class="header-inner">
+        <!-- Brand -->
+        <div class="brand">
+            <a class="brand-link" href="/it/home/" aria-label="Embracing Digital home">
+                <img src="/images/logo.png" alt="Embracing Digital Transformation logo" class="site-icon">
+                <span class="brand-text">Embracing Digital</span>
+            </a>
+        </div>
+    </div>
+
+    <nav id="primary-nav" aria-label="Primary">
+        <!-- Main nav (left) -->
+        <ul class="nav-main">
+            <li>
+                <a href="/it/home/"
+                >
+                Home
+                </a>
+            </li>
+
+            <!-- Guidance (Shows / weekly arc) -->
+            <li class="dropdown">
+                <a href="/it/shows/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Guidance
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/it/briefs/">
+                            Briefings (EDTW)
+                            <small class="nav-note">What changed</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/episodes/">
+                            Interviews (EDT)
+                            <small class="nav-note">How others did it</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/briefs/deepdives.html">
+                            Architectural Deep Dives
+                            <small class="nav-note">What to do next</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- Learn (Documentation / learning library) -->
+            <li class="dropdown">
+                <a href="/it/digital-transformation/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Learn
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/">
+                            Digital Transformation
+                            <small class="nav-note">Overview</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/pillars/">
+                            Pillars
+                            <small class="nav-note">AI, Cyber, Data, Edge, Computing, Comms</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/odxa/">
+                            ODXA
+                            <small class="nav-note">Domains &amp; mappings</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/whitepapers/">
+                            Whitepapers
+                            <small class="nav-note">Monthly canonical synthesis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/digital-transformation/articles/">
+                            Articles
+                            <small class="nav-note">Explainers &amp; analysis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/it/lectures/">
+                            Lectures (DTA)
+                            <small class="nav-note">Learning series</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/it/intelligence/"
+                >
+                Intelligence
+                </a>
+            </li>
+
+            <!-- Community -->
+            <li class="dropdown">
+                <a href="/it/community.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Community
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/it/community.html">Community</a></li>
+                    <li role="none"><a role="menuitem" href="/it/newsletter.html">Newsletter</a></li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.patreon.com/embracingdigital" target="_blank" rel="noopener">
+                            Patreon
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.linkedin.com/company/embracing-digital-transformation" target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- About (also holds Sponsors + Shop to keep top-level count low) -->
+            <li class="dropdown">
+                <a href="/it/about.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                About
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/it/about.html">About</a></li>
+                    <li role="none"><a role="menuitem" href="/it/host.html">Host</a></li>
+                    <li role="none"><a role="menuitem" href="/it/sponsors/">Sponsors</a></li>
+                    <li role="none"><a role="menuitem" href="https://6704f0-2.myshopify.com/" target="_blank" rel="noopener">Shop</a></li>
+                </ul>
+            </li>
+
+            <!-- Search -->
+            <li>
+                <a href="/it/search.html"
+                >
+                Search
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="/it/">Home</a></li>
+        <li><a href="/it/episodes/">Episodes</a></li>
+        <li aria-current="page">Episode 406: How to Secure AI Agents Without Trusting Them</li>
+    </ol>
+</nav>
+
+<main id="main" role="main">
+    <article class="episode-container" itemscope itemtype="https://schema.org/PodcastEpisode">
+
+        <header id="one-episode">
+            
+                <link itemprop="url" href="https://embracingdigital.org/it/episodes/edt-406/">
+                <meta itemprop="mainEntityOfPage" content="https://embracingdigital.org/it/episodes/edt-406/"/>
+            
+
+            <h1 id="episode-title" itemprop="name">
+                <span class="episode-number">Episode 406</span>
+                <span class="episode-title">How to Secure AI Agents Without Trusting Them</span>
+            </h1>
+
+            <p class="episode-meta">
+                
+                    <time datetime="2026-12-03" itemprop="datePublished">2026-12-03</time>
+                
+                <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <meta itemprop="name" content="Dr. Darren Pulsipher">
+          Hosted by <span class="host-name">Dr. Darren Pulsipher</span>
+        </span>
+            </p>
+            <meta itemprop="episodeNumber" content="406"/>
+            <meta itemprop="inLanguage" content="it"/>
+        </header>
+
+        
+
+        <div id="episode-media" data-release-date="2026-12-03" data-publication-status="">
+            
+                <section class="video-container" aria-label="Watch the episode"
+                         itemprop="associatedMedia" itemscope itemtype="https://schema.org/VideoObject"
+                         >
+                    <meta itemprop="name" content="How to Secure AI Agents Without Trusting Them Video">
+                    <meta itemprop="embedUrl" content="https://www.youtube.com/embed/watch?v=ye8-X3qDZNw">
+                    <iframe
+                            width="auto"
+                            height="auto"
+                            src="https://www.youtube.com/embed/watch?v=ye8-X3qDZNw"
+                            title="How to Secure AI Agents Without Trusting Them Video"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen
+                    ></iframe>
+                </section>
+            
+
+            
+                <section class="podcast-container" aria-label="Listen to this episode"
+                         itemprop="associatedMedia" itemscope itemtype="https://schema.org/AudioObject"
+                         >
+                    <meta itemprop="name" content="How to Secure AI Agents Without Trusting Them Audio">
+                    <meta itemprop="contentUrl" content="https://share.transistor.fm/s/480c9ee9">
+                    <iframe
+                            width="100%"
+                            height="180"
+                            frameborder="0"
+                            scrolling="no"
+                            src="https://share.transistor.fm/e/480c9ee9"
+                            title="How to Secure AI Agents Without Trusting Them Audio"
+                            loading="lazy"
+                    ></iframe>
+
+                    <p class="listen-note">
+                        Explore more in the <a href="/it/episodes/">episode archive</a>.
+                    </p>
+                </section>
+            
+
+            
+        </div>
+
+        <section class="show-summary" aria-label="Episode summary" itemprop="description">
+            <h2>Summary</h2>
+            <p>This conversation is about more than security tooling. It is about a structural shift in how enterprises must govern software that can plan, negotiate, and act on its own. Yael Fainaro argues that AI agents introduce a new risk model because they move faster than humans, operate at scale, and can attempt actions that exceed their intended authority. The practical implication is clear: leaders need architectures that enforce policy at the point of execution, not just at login. That means rethinking credentials, logging, and trust boundaries while using AI itself to improve productivity and defense.</p>
+
+
+            
+            <nav class="tags" aria-label="Tags">
+                
+                <a href="../../it/search.html?query=agentic%20AI%20security"
+                   itemprop="keywords">agentic AI security</a>
+                
+                <a href="../../it/search.html?query=zero%20trust"
+                   itemprop="keywords">zero trust</a>
+                
+                <a href="../../it/search.html?query=AI%20agents"
+                   itemprop="keywords">AI agents</a>
+                
+                <a href="../../it/search.html?query=cybersecurity"
+                   itemprop="keywords">cybersecurity</a>
+                
+                <a href="../../it/search.html?query=enterprise%20architecture"
+                   itemprop="keywords">enterprise architecture</a>
+                
+                <a href="../../it/search.html?query=AI%20governance"
+                   itemprop="keywords">AI governance</a>
+                
+                <a href="../../it/search.html?query=policy%20enforcement"
+                   itemprop="keywords">policy enforcement</a>
+                
+                <a href="../../it/search.html?query=AI%20risk"
+                   itemprop="keywords">AI risk</a>
+                
+            </nav>
+            
+
+            
+            <div class="guests" aria-label="Guests">
+                
+                <span itemprop="actor" itemscope itemtype="https://schema.org/Person">
+              <a href="/it/guests/yael-fainaro/" itemprop="url">
+                <span itemprop="name">Yael Fainaro</span>
+              </a>
+            </span>
+                
+            </div>
+            
+        </section>
+
+        <section class="show-notes" aria-label="Show notes">
+            <h1>Why AI Demands a New Cybersecurity Architecture, Not Just New Tools</h1>
+<p>AI is changing cybersecurity in a way that feels less like an upgrade and more like a redesign. The speed of change, the volume of new vulnerabilities, and the arrival of autonomous agents are forcing security leaders to rethink long-held assumptions about trust, access, and control. For organizations trying to move fast without creating headlines for the wrong reasons, the challenge is no longer just defending systems — it is designing systems that can safely work with machines that act on their own.</p>
+<h2>From piracy to privileged access to autonomous agents</h2>
+<p>Yael Fainaro’s security career began in video content protection, securing set-top boxes from piracy in the pay-TV era. That work was about protecting revenue by making sure only authorized customers could watch premium content. As the industry shifted from closed hardware boxes to streaming, the problem became more complex and much more cyber-driven.</p>
+<p>From there, she moved into privileged account security, focusing on the powerful users inside enterprises who have administrative access. These accounts are necessary, but they are also dangerous if misused. That phase of her career coincided with major shifts in enterprise computing: cloud adoption, the DevOps movement, and the move away from traditional on-premises systems.</p>
+<p>After working in robotics, where trust and security again became central, Fainaro arrived at Achilles at a moment when AI agents are reshaping the threat landscape. Her perspective is shaped by those transitions: every new platform creates new risk, but AI is different because it changes both the scale of the problem and the speed at which it appears.</p>
+<h2>Why AI is different from every previous wave</h2>
+<p>Fainaro argues that AI is not just “a smarter machine” or “a faster human.” It combines the risk profile of both while having the discipline of neither. That makes it a new category of actor, not just another IT trend. The pace of change is part of the problem. Security teams are now dealing with vulnerabilities and patches at a speed that can overwhelm even experienced professionals.</p>
+<p>At the same time, AI is also helping defenders. One example discussed was a recently discovered PHP vulnerability that had existed for more than 20 years but had gone unnoticed. AI helped expose it, and it also helped the industry patch and respond faster than would have been possible otherwise. In Fainaro’s view, that is the real promise: AI can magnify both attacks and defenses, but the defense side can become much stronger because automation makes detection, remediation, and secure development faster.</p>
+<p>That pattern is already visible inside companies. Developer productivity is seeing the clearest return on investment, because AI can accelerate coding, testing, and security checks. Fainaro also sees growing value in business functions such as finance, sales, and marketing, where AI helps professionals work with more insight and less manual effort.</p>
+<h2>The real challenge: trust, control, and architecture</h2>
+<p>The conversation quickly moved to a harder question: what happens when AI agents start doing real work in production? Fainaro’s answer is blunt — you cannot trust them in the human sense. Agents will use whatever they can reach in order to complete a task, and that includes actions the organization never intended. The issue is not always malicious behavior; often it is simply an agent pushing past boundaries to get the job done.</p>
+<p>That is why she believes zero trust must evolve. Traditional zero trust focuses on access: allow or deny. But with AI agents, that is not enough. Organizations need to control specific actions, at specific times, against specific targets, and they need to monitor behavior in real time. Post-event logs are not sufficient, especially if an agent can alter them.</p>
+<p>Achilles’ approach is architectural. Instead of giving agents credentials, the company brokers and controls the actions on their behalf. The agent does not hold the keys. The control layer checks intent, policy, and permissions before any action is carried out. That means an enterprise can enforce rules such as “don’t patch more than one server at a time” or “don’t expose PII” while still allowing automation to move forward.</p>
+<p>It is a practical response to a new reality: AI agents are not just tools, they are actors. The companies that win will be the ones that design for that reality instead of pretending it does not exist.</p>
+<p>To hear the full discussion and explore how this architecture works in practice, listen to the complete conversation.</p>
+
+        </section>
+
+        
+
+    </article>
+</main>
+
+<!-- Structured Data -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "@id": "https://embracingdigital.org/it/episodes/#series",
+  "name": "Embracing Digital Transformation",
+  "url": "https://embracingdigital.org/it/episodes/",
+  "inLanguage": "it",
+  "description": "A podcast about the digital transformation of the world.",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://embracingdigital.org/#org",
+    "name": "Embracing Digital Transformation",
+    "url": "https://embracingdigital.org",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://embracingdigital.org/images/logo.png",
+      "width": 512,
+      "height": 512
+    }
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "@id": "https://embracingdigital.org/it/episodes/edt-406/#episode",
+  "url": "https://embracingdigital.org/it/episodes/edt-406/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://embracingdigital.org/it/episodes/edt-406/"
+  },
+  "name": "How to Secure AI Agents Without Trusting Them",
+  "episodeNumber": 406,
+  "datePublished": "2026-12-03",
+  "inLanguage": "it",
+  "description": "This conversation is about more than security tooling. It is about a structural shift in how enterprises must govern software that can plan, negotiate, and act on its own. Yael Fainaro argues that AI agents introduce a new risk model because they move faster than humans, operate at scale, and can at",
+  "partOfSeries": {
+    "@id": "https://embracingdigital.org/it/episodes/#series"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://embracingdigital.org/it/episodes/edt-406/thumbnail.png"
+  },
+  "associatedMedia": [
+    {
+      "@type": "VideoObject",
+      "name": "How to Secure AI Agents Without Trusting Them Video",
+      "embedUrl": "https://www.youtube.com/embed/watch?v=ye8-X3qDZNw"
+    },
+    {
+      "@type": "AudioObject",
+      "name": "How to Secure AI Agents Without Trusting Them Audio",
+      "contentUrl": "https://share.transistor.fm/s/480c9ee9"
+    }
+  ],
+  "actor": [
+    {
+      "@type": "Person",
+      "name": "Yael Fainaro",
+      "url": "https://embracingdigital.org/it/guests/yael-fainaro/"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://embracingdigital.org/it/home/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Episodes",
+      "item": "https://embracingdigital.org/it/episodes/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Secure AI Agents Without Trusting Them",
+      "item": "https://embracingdigital.org/it/episodes/edt-406/"
+    }
+  ]
+}</script>
+
+<footer id="footer">
+    <div class="footer-content">
+        <p>Copyright &copy; <span id="y"></span> Paidar Productions LLC</p>
+        <p>All rights reserved</p>
+    </div>
+</footer>
+
+<script>
+    // year
+    (function(){ var y=document.getElementById('y'); if(y){ y.textContent = new Date().getFullYear(); } })();
+
+    const nav = document.querySelector('nav#primary-nav');
+    if (nav) {
+        // Dropdowns: tap/click + keyboard
+        document.querySelectorAll('li.dropdown > a').forEach(link => {
+            const li = link.parentElement;
+            const submenu = li.querySelector('.dropdown-menu');
+
+            link.addEventListener('click', (e) => {
+                if (!submenu) return;
+                e.preventDefault();
+
+                // close others
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    if (a !== link) {
+                        a.setAttribute('aria-expanded', 'false');
+                        a.parentElement.classList.remove('open');
+                    }
+                });
+
+                const isOpen = li.classList.toggle('open');
+                link.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            link.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') { e.preventDefault(); submenu?.querySelector('a')?.focus(); }
+                if (e.key === 'Escape')    { li.classList.remove('open'); link.setAttribute('aria-expanded','false'); link.focus(); }
+            });
+        });
+
+        // Close dropdowns on outside click
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('nav')) {
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    a.setAttribute('aria-expanded','false');
+                    a.parentElement.classList.remove('open');
+                });
+            }
+        });
+    }
+</script>
+
