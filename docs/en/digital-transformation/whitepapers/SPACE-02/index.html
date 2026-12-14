@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.26">
+<meta name="author" content="Dr. Darren W. Pulsipher">
+<title>SPACE-02 | Embracing Digital</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
+<style>
+/*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
+/* Uncomment the following line when using as a custom stylesheet */
+/* @import "https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700"; */
+html{font-family:sans-serif;-webkit-text-size-adjust:100%}
+a{background:none}
+a:focus{outline:thin dotted}
+a:active,a:hover{outline:0}
+h1{font-size:2em;margin:.67em 0}
+b,strong{font-weight:bold}
+abbr{font-size:.9em}
+abbr[title]{cursor:help;border-bottom:1px dotted #dddddf;text-decoration:none}
+dfn{font-style:italic}
+hr{height:0}
+mark{background:#ff0;color:#000}
+code,kbd,pre,samp{font-family:monospace;font-size:1em}
+pre{white-space:pre-wrap}
+q{quotes:"\201C" "\201D" "\2018" "\2019"}
+small{font-size:80%}
+sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}
+sup{top:-.5em}
+sub{bottom:-.25em}
+img{border:0}
+svg:not(:root){overflow:hidden}
+figure{margin:0}
+audio,video{display:inline-block}
+audio:not([controls]){display:none;height:0}
+fieldset{border:1px solid silver;margin:0 2px;padding:.35em .625em .75em}
+legend{border:0;padding:0}
+button,input,select,textarea{font-family:inherit;font-size:100%;margin:0}
+button,input{line-height:normal}
+button,select{text-transform:none}
+button,html input[type=button],input[type=reset],input[type=submit]{-webkit-appearance:button;cursor:pointer}
+button[disabled],html input[disabled]{cursor:default}
+input[type=checkbox],input[type=radio]{padding:0}
+button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}
+textarea{overflow:auto;vertical-align:top}
+table{border-collapse:collapse;border-spacing:0}
+*,::before,::after{box-sizing:border-box}
+html,body{font-size:100%}
+body{background:#fff;color:rgba(0,0,0,.8);padding:0;margin:0;font-family:"Noto Serif","DejaVu Serif",serif;line-height:1;position:relative;cursor:auto;-moz-tab-size:4;-o-tab-size:4;tab-size:4;word-wrap:anywhere;-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased}
+a:hover{cursor:pointer}
+img,object,embed{max-width:100%;height:auto}
+object,embed{height:100%}
+img{-ms-interpolation-mode:bicubic}
+.left{float:left!important}
+.right{float:right!important}
+.text-left{text-align:left!important}
+.text-right{text-align:right!important}
+.text-center{text-align:center!important}
+.text-justify{text-align:justify!important}
+.hide{display:none}
+img,object,svg{display:inline-block;vertical-align:middle}
+textarea{height:auto;min-height:50px}
+select{width:100%}
+.subheader,.admonitionblock td.content>.title,.audioblock>.title,.exampleblock>.title,.imageblock>.title,.listingblock>.title,.literalblock>.title,.stemblock>.title,.openblock>.title,.paragraph>.title,.quoteblock>.title,table.tableblock>.title,.verseblock>.title,.videoblock>.title,.dlist>.title,.olist>.title,.ulist>.title,.qlist>.title,.hdlist>.title{line-height:1.45;color:#7a2518;font-weight:400;margin-top:0;margin-bottom:.25em}
+div,dl,dt,dd,ul,ol,li,h1,h2,h3,#toctitle,.sidebarblock>.content>.title,h4,h5,h6,pre,form,p,blockquote,th,td{margin:0;padding:0}
+a{color:#2156a5;text-decoration:underline;line-height:inherit}
+a:hover,a:focus{color:#1d4b8f}
+a img{border:0}
+p{line-height:1.6;margin-bottom:1.25em;text-rendering:optimizeLegibility}
+p aside{font-size:.875em;line-height:1.35;font-style:italic}
+h1,h2,h3,#toctitle,.sidebarblock>.content>.title,h4,h5,h6{font-family:"Open Sans","DejaVu Sans",sans-serif;font-weight:300;font-style:normal;color:#ba3925;text-rendering:optimizeLegibility;margin-top:1em;margin-bottom:.5em;line-height:1.0125em}
+h1 small,h2 small,h3 small,#toctitle small,.sidebarblock>.content>.title small,h4 small,h5 small,h6 small{font-size:60%;color:#e99b8f;line-height:0}
+h1{font-size:2.125em}
+h2{font-size:1.6875em}
+h3,#toctitle,.sidebarblock>.content>.title{font-size:1.375em}
+h4,h5{font-size:1.125em}
+h6{font-size:1em}
+hr{border:solid #dddddf;border-width:1px 0 0;clear:both;margin:1.25em 0 1.1875em}
+em,i{font-style:italic;line-height:inherit}
+strong,b{font-weight:bold;line-height:inherit}
+small{font-size:60%;line-height:inherit}
+code{font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;font-weight:400;color:rgba(0,0,0,.9)}
+ul,ol,dl{line-height:1.6;margin-bottom:1.25em;list-style-position:outside;font-family:inherit}
+ul,ol{margin-left:1.5em}
+ul li ul,ul li ol{margin-left:1.25em;margin-bottom:0}
+ul.circle{list-style-type:circle}
+ul.disc{list-style-type:disc}
+ul.square{list-style-type:square}
+ul.circle ul:not([class]),ul.disc ul:not([class]),ul.square ul:not([class]){list-style:inherit}
+ol li ul,ol li ol{margin-left:1.25em;margin-bottom:0}
+dl dt{margin-bottom:.3125em;font-weight:bold}
+dl dd{margin-bottom:1.25em}
+blockquote{margin:0 0 1.25em;padding:.5625em 1.25em 0 1.1875em;border-left:1px solid #ddd}
+blockquote,blockquote p{line-height:1.6;color:rgba(0,0,0,.85)}
+@media screen and (min-width:768px){h1,h2,h3,#toctitle,.sidebarblock>.content>.title,h4,h5,h6{line-height:1.2}
+h1{font-size:2.75em}
+h2{font-size:2.3125em}
+h3,#toctitle,.sidebarblock>.content>.title{font-size:1.6875em}
+h4{font-size:1.4375em}}
+table{background:#fff;margin-bottom:1.25em;border:1px solid #dedede;word-wrap:normal}
+table thead,table tfoot{background:#f7f8f7}
+table thead tr th,table thead tr td,table tfoot tr th,table tfoot tr td{padding:.5em .625em .625em;font-size:inherit;color:rgba(0,0,0,.8);text-align:left}
+table tr th,table tr td{padding:.5625em .625em;font-size:inherit;color:rgba(0,0,0,.8)}
+table tr.even,table tr.alt{background:#f8f8f7}
+table thead tr th,table tfoot tr th,table tbody tr td,table tr td,table tfoot tr td{line-height:1.6}
+h1,h2,h3,#toctitle,.sidebarblock>.content>.title,h4,h5,h6{line-height:1.2;word-spacing:-.05em}
+h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title strong,h4 strong,h5 strong,h6 strong{font-weight:400}
+.center{margin-left:auto;margin-right:auto}
+.stretch{width:100%}
+.clearfix::before,.clearfix::after,.float-group::before,.float-group::after{content:" ";display:table}
+.clearfix::after,.float-group::after{clear:both}
+:not(pre).nobreak{word-wrap:normal}
+:not(pre).nowrap{white-space:nowrap}
+:not(pre).pre-wrap{white-space:pre-wrap}
+:not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
+pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
+pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
+pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
+em em{font-style:normal}
+strong strong{font-weight:400}
+.keyseq{color:rgba(51,51,51,.8)}
+kbd{font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;display:inline-block;color:rgba(0,0,0,.8);font-size:.65em;line-height:1.45;background:#f7f7f7;border:1px solid #ccc;border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.2),inset 0 0 0 .1em #fff;margin:0 .15em;padding:.2em .5em;vertical-align:middle;position:relative;top:-.1em;white-space:nowrap}
+.keyseq kbd:first-child{margin-left:0}
+.keyseq kbd:last-child{margin-right:0}
+.menuseq,.menuref{color:#000}
+.menuseq b:not(.caret),.menuref{font-weight:inherit}
+.menuseq{word-spacing:-.02em}
+.menuseq b.caret{font-size:1.25em;line-height:.8}
+.menuseq i.caret{font-weight:bold;text-align:center;width:.45em}
+b.button::before,b.button::after{position:relative;top:-1px;font-weight:400}
+b.button::before{content:"[";padding:0 3px 0 2px}
+b.button::after{content:"]";padding:0 2px 0 3px}
+p a>code:hover{color:rgba(0,0,0,.9)}
+#header,#content,#footnotes,#footer{width:100%;margin:0 auto;max-width:62.5em;*zoom:1;position:relative;padding-left:.9375em;padding-right:.9375em}
+#header::before,#header::after,#content::before,#content::after,#footnotes::before,#footnotes::after,#footer::before,#footer::after{content:" ";display:table}
+#header::after,#content::after,#footnotes::after,#footer::after{clear:both}
+#content{margin-top:1.25em}
+#content::before{content:none}
+#header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
+#header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
+#header .details span:first-child{margin-left:-.125em}
+#header .details span.email a{color:rgba(0,0,0,.85)}
+#header .details br{display:none}
+#header .details br+span::before{content:"\00a0\2013\00a0"}
+#header .details br+span.author::before{content:"\00a0\22c5\00a0";color:rgba(0,0,0,.85)}
+#header .details br+span#revremark::before{content:"\00a0|\00a0"}
+#header #revnumber{text-transform:capitalize}
+#header #revnumber::after{content:"\00a0"}
+#content>h1:first-child:not([class]){color:rgba(0,0,0,.85);border-bottom:1px solid #dddddf;padding-bottom:8px;margin-top:0;padding-top:1rem;margin-bottom:1.25rem}
+#toc{border-bottom:1px solid #e7e7e9;padding-bottom:.5em}
+#toc>ul{margin-left:.125em}
+#toc ul.sectlevel0>li>a{font-style:italic}
+#toc ul.sectlevel0 ul.sectlevel1{margin:.5em 0}
+#toc ul{font-family:"Open Sans","DejaVu Sans",sans-serif;list-style-type:none}
+#toc li{line-height:1.3334;margin-top:.3334em}
+#toc a{text-decoration:none}
+#toc a:active{text-decoration:underline}
+#toctitle{color:#7a2518;font-size:1.2em}
+@media screen and (min-width:768px){#toctitle{font-size:1.375em}
+body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
+#toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
+#toc.toc2>ul{font-size:.9em;margin-bottom:0}
+#toc.toc2 ul ul{margin-left:0;padding-left:1em}
+#toc.toc2 ul.sectlevel0 ul.sectlevel1{padding-left:0;margin-top:.5em;margin-bottom:.5em}
+body.toc2.toc-right{padding-left:0;padding-right:15em}
+body.toc2.toc-right #toc.toc2{border-right-width:0;border-left:1px solid #e7e7e9;left:auto;right:0}}
+@media screen and (min-width:1280px){body.toc2{padding-left:20em;padding-right:0}
+#toc.toc2{width:20em}
+#toc.toc2 #toctitle{font-size:1.375em}
+#toc.toc2>ul{font-size:.95em}
+#toc.toc2 ul ul{padding-left:1.25em}
+body.toc2.toc-right{padding-left:0;padding-right:20em}}
+#content #toc{border:1px solid #e0e0dc;margin-bottom:1.25em;padding:1.25em;background:#f8f8f7;border-radius:4px}
+#content #toc>:first-child{margin-top:0}
+#content #toc>:last-child{margin-bottom:0}
+#footer{max-width:none;background:rgba(0,0,0,.8);padding:1.25em}
+#footer-text{color:hsla(0,0%,100%,.8);line-height:1.44}
+#content{margin-bottom:.625em}
+.sect1{padding-bottom:.625em}
+@media screen and (min-width:768px){#content{margin-bottom:1.25em}
+.sect1{padding-bottom:1.25em}}
+.sect1:last-child{padding-bottom:0}
+.sect1+.sect1{border-top:1px solid #e7e7e9}
+#content h1>a.anchor,h2>a.anchor,h3>a.anchor,#toctitle>a.anchor,.sidebarblock>.content>.title>a.anchor,h4>a.anchor,h5>a.anchor,h6>a.anchor{position:absolute;z-index:1001;width:1.5ex;margin-left:-1.5ex;display:block;text-decoration:none!important;visibility:hidden;text-align:center;font-weight:400}
+#content h1>a.anchor::before,h2>a.anchor::before,h3>a.anchor::before,#toctitle>a.anchor::before,.sidebarblock>.content>.title>a.anchor::before,h4>a.anchor::before,h5>a.anchor::before,h6>a.anchor::before{content:"\00A7";font-size:.85em;display:block;padding-top:.1em}
+#content h1:hover>a.anchor,#content h1>a.anchor:hover,h2:hover>a.anchor,h2>a.anchor:hover,h3:hover>a.anchor,#toctitle:hover>a.anchor,.sidebarblock>.content>.title:hover>a.anchor,h3>a.anchor:hover,#toctitle>a.anchor:hover,.sidebarblock>.content>.title>a.anchor:hover,h4:hover>a.anchor,h4>a.anchor:hover,h5:hover>a.anchor,h5>a.anchor:hover,h6:hover>a.anchor,h6>a.anchor:hover{visibility:visible}
+#content h1>a.link,h2>a.link,h3>a.link,#toctitle>a.link,.sidebarblock>.content>.title>a.link,h4>a.link,h5>a.link,h6>a.link{color:#ba3925;text-decoration:none}
+#content h1>a.link:hover,h2>a.link:hover,h3>a.link:hover,#toctitle>a.link:hover,.sidebarblock>.content>.title>a.link:hover,h4>a.link:hover,h5>a.link:hover,h6>a.link:hover{color:#a53221}
+details,.audioblock,.imageblock,.literalblock,.listingblock,.stemblock,.videoblock{margin-bottom:1.25em}
+details{margin-left:1.25rem}
+details>summary{cursor:pointer;display:block;position:relative;line-height:1.6;margin-bottom:.625rem;outline:none;-webkit-tap-highlight-color:transparent}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"";border:solid transparent;border-left:solid;border-width:.3em 0 .3em .5em;position:absolute;top:.5em;left:-1.25rem;transform:translateX(15%)}
+details[open]>summary::before{border:solid transparent;border-top:solid;border-width:.5em .3em 0;transform:translateY(15%)}
+details>summary::after{content:"";width:1.25rem;height:1em;position:absolute;top:.3em;left:-1.25rem}
+.admonitionblock td.content>.title,.audioblock>.title,.exampleblock>.title,.imageblock>.title,.listingblock>.title,.literalblock>.title,.stemblock>.title,.openblock>.title,.paragraph>.title,.quoteblock>.title,table.tableblock>.title,.verseblock>.title,.videoblock>.title,.dlist>.title,.olist>.title,.ulist>.title,.qlist>.title,.hdlist>.title{text-rendering:optimizeLegibility;text-align:left;font-family:"Noto Serif","DejaVu Serif",serif;font-size:1rem;font-style:italic}
+table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
+.paragraph.lead>p,#preamble>.sectionbody>[class=paragraph]:first-of-type p{font-size:1.21875em;line-height:1.6;color:rgba(0,0,0,.85)}
+.admonitionblock>table{border-collapse:separate;border:0;background:none;width:100%}
+.admonitionblock>table td.icon{text-align:center;width:80px}
+.admonitionblock>table td.icon img{max-width:none}
+.admonitionblock>table td.icon .title{font-weight:bold;font-family:"Open Sans","DejaVu Sans",sans-serif;text-transform:uppercase}
+.admonitionblock>table td.content{padding-left:1.125em;padding-right:1.25em;border-left:1px solid #dddddf;color:rgba(0,0,0,.6);word-wrap:anywhere}
+.admonitionblock>table td.content>:last-child>:last-child{margin-bottom:0}
+.exampleblock>.content{border:1px solid #e6e6e6;margin-bottom:1.25em;padding:1.25em;background:#fff;border-radius:4px}
+.sidebarblock{border:1px solid #dbdbd6;margin-bottom:1.25em;padding:1.25em;background:#f3f3f2;border-radius:4px}
+.sidebarblock>.content>.title{color:#7a2518;margin-top:0;text-align:center}
+.exampleblock>.content>:first-child,.sidebarblock>.content>:first-child{margin-top:0}
+.exampleblock>.content>:last-child,.exampleblock>.content>:last-child>:last-child,.exampleblock>.content .olist>ol>li:last-child>:last-child,.exampleblock>.content .ulist>ul>li:last-child>:last-child,.exampleblock>.content .qlist>ol>li:last-child>:last-child,.sidebarblock>.content>:last-child,.sidebarblock>.content>:last-child>:last-child,.sidebarblock>.content .olist>ol>li:last-child>:last-child,.sidebarblock>.content .ulist>ul>li:last-child>:last-child,.sidebarblock>.content .qlist>ol>li:last-child>:last-child{margin-bottom:0}
+.literalblock pre,.listingblock>.content>pre{border-radius:4px;overflow-x:auto;padding:1em;font-size:.8125em}
+@media screen and (min-width:768px){.literalblock pre,.listingblock>.content>pre{font-size:.90625em}}
+@media screen and (min-width:1280px){.literalblock pre,.listingblock>.content>pre{font-size:1em}}
+.literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
+.literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
+.listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
+.listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
+.listingblock:hover code[data-lang]::before{display:block}
+.listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
+.listingblock.terminal pre .command:not([data-prompt])::before{content:"$"}
+.listingblock pre.highlightjs{padding:0}
+.listingblock pre.highlightjs>code{padding:1em;border-radius:4px}
+.listingblock pre.prettyprint{border-width:0}
+.prettyprint{background:#f7f7f8}
+pre.prettyprint .linenums{line-height:1.45;margin-left:2em}
+pre.prettyprint li{background:none;list-style-type:inherit;padding-left:0}
+pre.prettyprint li code[data-lang]::before{opacity:1}
+pre.prettyprint li:not(:first-child) code[data-lang]::before{display:none}
+table.linenotable{border-collapse:separate;border:0;margin-bottom:0;background:none}
+table.linenotable td[class]{color:inherit;vertical-align:top;padding:0;line-height:inherit;white-space:normal}
+table.linenotable td.code{padding-left:.75em}
+table.linenotable td.linenos,pre.pygments .linenos{border-right:1px solid;opacity:.35;padding-right:.5em;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+pre.pygments span.linenos{display:inline-block;margin-right:.75em}
+.quoteblock{margin:0 1em 1.25em 1.5em;display:table}
+.quoteblock:not(.excerpt)>.title{margin-left:-1.5em;margin-bottom:.75em}
+.quoteblock blockquote,.quoteblock p{color:rgba(0,0,0,.85);font-size:1.15rem;line-height:1.75;word-spacing:.1em;letter-spacing:0;font-style:italic;text-align:justify}
+.quoteblock blockquote{margin:0;padding:0;border:0}
+.quoteblock blockquote::before{content:"\201c";float:left;font-size:2.75em;font-weight:bold;line-height:.6em;margin-left:-.6em;color:#7a2518;text-shadow:0 1px 2px rgba(0,0,0,.1)}
+.quoteblock blockquote>.paragraph:last-child p{margin-bottom:0}
+.quoteblock .attribution{margin-top:.75em;margin-right:.5ex;text-align:right}
+.verseblock{margin:0 1em 1.25em}
+.verseblock pre{font-family:"Open Sans","DejaVu Sans",sans-serif;font-size:1.15rem;color:rgba(0,0,0,.85);font-weight:300;text-rendering:optimizeLegibility}
+.verseblock pre strong{font-weight:400}
+.verseblock .attribution{margin-top:1.25rem;margin-left:.5ex}
+.quoteblock .attribution,.verseblock .attribution{font-size:.9375em;line-height:1.45;font-style:italic}
+.quoteblock .attribution br,.verseblock .attribution br{display:none}
+.quoteblock .attribution cite,.verseblock .attribution cite{display:block;letter-spacing:-.025em;color:rgba(0,0,0,.6)}
+.quoteblock.abstract blockquote::before,.quoteblock.excerpt blockquote::before,.quoteblock .quoteblock blockquote::before{display:none}
+.quoteblock.abstract blockquote,.quoteblock.abstract p,.quoteblock.excerpt blockquote,.quoteblock.excerpt p,.quoteblock .quoteblock blockquote,.quoteblock .quoteblock p{line-height:1.6;word-spacing:0}
+.quoteblock.abstract{margin:0 1em 1.25em;display:block}
+.quoteblock.abstract>.title{margin:0 0 .375em;font-size:1.15em;text-align:center}
+.quoteblock.excerpt>blockquote,.quoteblock .quoteblock{padding:0 0 .25em 1em;border-left:.25em solid #dddddf}
+.quoteblock.excerpt,.quoteblock .quoteblock{margin-left:0}
+.quoteblock.excerpt blockquote,.quoteblock.excerpt p,.quoteblock .quoteblock blockquote,.quoteblock .quoteblock p{color:inherit;font-size:1.0625rem}
+.quoteblock.excerpt .attribution,.quoteblock .quoteblock .attribution{color:inherit;font-size:.85rem;text-align:left;margin-right:0}
+p.tableblock:last-child{margin-bottom:0}
+td.tableblock>.content{margin-bottom:1.25em;word-wrap:anywhere}
+td.tableblock>.content>:last-child{margin-bottom:-1.25em}
+table.tableblock,th.tableblock,td.tableblock{border:0 solid #dedede}
+table.grid-all>*>tr>*{border-width:1px}
+table.grid-cols>*>tr>*{border-width:0 1px}
+table.grid-rows>*>tr>*{border-width:1px 0}
+table.frame-all{border-width:1px}
+table.frame-ends{border-width:1px 0}
+table.frame-sides{border-width:0 1px}
+table.frame-none>colgroup+*>:first-child>*,table.frame-sides>colgroup+*>:first-child>*{border-top-width:0}
+table.frame-none>:last-child>:last-child>*,table.frame-sides>:last-child>:last-child>*{border-bottom-width:0}
+table.frame-none>*>tr>:first-child,table.frame-ends>*>tr>:first-child{border-left-width:0}
+table.frame-none>*>tr>:last-child,table.frame-ends>*>tr>:last-child{border-right-width:0}
+table.stripes-all>*>tr,table.stripes-odd>*>tr:nth-of-type(odd),table.stripes-even>*>tr:nth-of-type(even),table.stripes-hover>*>tr:hover{background:#f8f8f7}
+th.halign-left,td.halign-left{text-align:left}
+th.halign-right,td.halign-right{text-align:right}
+th.halign-center,td.halign-center{text-align:center}
+th.valign-top,td.valign-top{vertical-align:top}
+th.valign-bottom,td.valign-bottom{vertical-align:bottom}
+th.valign-middle,td.valign-middle{vertical-align:middle}
+table thead th,table tfoot th{font-weight:bold}
+tbody tr th{background:#f7f8f7}
+tbody tr th,tbody tr th p,tfoot tr th,tfoot tr th p{color:rgba(0,0,0,.8);font-weight:bold}
+p.tableblock>code:only-child{background:none;padding:0}
+p.tableblock{font-size:1em}
+ol{margin-left:1.75em}
+ul li ol{margin-left:1.5em}
+dl dd{margin-left:1.125em}
+dl dd:last-child,dl dd:last-child>:last-child{margin-bottom:0}
+li p,ul dd,ol dd,.olist .olist,.ulist .ulist,.ulist .olist,.olist .ulist{margin-bottom:.625em}
+ul.checklist,ul.none,ol.none,ul.no-bullet,ol.no-bullet,ol.unnumbered,ul.unstyled,ol.unstyled{list-style-type:none}
+ul.no-bullet,ol.no-bullet,ol.unnumbered{margin-left:.625em}
+ul.unstyled,ol.unstyled{margin-left:0}
+li>p:empty:only-child::before{content:"";display:inline-block}
+ul.checklist>li>p:first-child{margin-left:-1em}
+ul.checklist>li>p:first-child>.fa-square-o:first-child,ul.checklist>li>p:first-child>.fa-check-square-o:first-child{width:1.25em;font-size:.8em;position:relative;bottom:.125em}
+ul.checklist>li>p:first-child>input[type=checkbox]:first-child{margin-right:.25em}
+ul.inline{display:flex;flex-flow:row wrap;list-style:none;margin:0 0 .625em -1.25em}
+ul.inline>li{margin-left:1.25em}
+.unstyled dl dt{font-weight:400;font-style:normal}
+ol.arabic{list-style-type:decimal}
+ol.decimal{list-style-type:decimal-leading-zero}
+ol.loweralpha{list-style-type:lower-alpha}
+ol.upperalpha{list-style-type:upper-alpha}
+ol.lowerroman{list-style-type:lower-roman}
+ol.upperroman{list-style-type:upper-roman}
+ol.lowergreek{list-style-type:lower-greek}
+.hdlist>table,.colist>table{border:0;background:none}
+.hdlist>table>tbody>tr,.colist>table>tbody>tr{background:none}
+td.hdlist1,td.hdlist2{vertical-align:top;padding:0 .625em}
+td.hdlist1{font-weight:bold;padding-bottom:1.25em}
+td.hdlist2{word-wrap:anywhere}
+.literalblock+.colist,.listingblock+.colist{margin-top:-.5em}
+.colist td:not([class]):first-child{padding:.4em .75em 0;line-height:1;vertical-align:top}
+.colist td:not([class]):first-child img{max-width:none}
+.colist td:not([class]):last-child{padding:.25em 0}
+.thumb,.th{line-height:0;display:inline-block;border:4px solid #fff;box-shadow:0 0 0 1px #ddd}
+.imageblock.left{margin:.25em .625em 1.25em 0}
+.imageblock.right{margin:.25em 0 1.25em .625em}
+.imageblock>.title{margin-bottom:0}
+.imageblock.thumb,.imageblock.th{border-width:6px}
+.imageblock.thumb>.title,.imageblock.th>.title{padding:0 .125em}
+.image.left,.image.right{margin-top:.25em;margin-bottom:.25em;display:inline-block;line-height:0}
+.image.left{margin-right:.625em}
+.image.right{margin-left:.625em}
+a.image{text-decoration:none;display:inline-block}
+a.image object{pointer-events:none}
+sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
+sup.footnote a,sup.footnoteref a{text-decoration:none}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
+#footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
+#footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
+#footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
+#footnotes .footnote a:first-of-type{font-weight:bold;text-decoration:none;margin-left:-1.05em}
+#footnotes .footnote:last-of-type{margin-bottom:0}
+#content #footnotes{margin-top:-.625em;margin-bottom:0;padding:.75em 0}
+div.unbreakable{page-break-inside:avoid}
+.big{font-size:larger}
+.small{font-size:smaller}
+.underline{text-decoration:underline}
+.overline{text-decoration:overline}
+.line-through{text-decoration:line-through}
+.aqua{color:#00bfbf}
+.aqua-background{background:#00fafa}
+.black{color:#000}
+.black-background{background:#000}
+.blue{color:#0000bf}
+.blue-background{background:#0000fa}
+.fuchsia{color:#bf00bf}
+.fuchsia-background{background:#fa00fa}
+.gray{color:#606060}
+.gray-background{background:#7d7d7d}
+.green{color:#006000}
+.green-background{background:#007d00}
+.lime{color:#00bf00}
+.lime-background{background:#00fa00}
+.maroon{color:#600000}
+.maroon-background{background:#7d0000}
+.navy{color:#000060}
+.navy-background{background:#00007d}
+.olive{color:#606000}
+.olive-background{background:#7d7d00}
+.purple{color:#600060}
+.purple-background{background:#7d007d}
+.red{color:#bf0000}
+.red-background{background:#fa0000}
+.silver{color:#909090}
+.silver-background{background:#bcbcbc}
+.teal{color:#006060}
+.teal-background{background:#007d7d}
+.white{color:#bfbfbf}
+.white-background{background:#fafafa}
+.yellow{color:#bfbf00}
+.yellow-background{background:#fafa00}
+span.icon>.fa{cursor:default}
+a span.icon>.fa{cursor:inherit}
+.admonitionblock td.icon [class^="fa icon-"]{font-size:2.5em;text-shadow:1px 1px 2px rgba(0,0,0,.5);cursor:default}
+.admonitionblock td.icon .icon-note::before{content:"\f05a";color:#19407c}
+.admonitionblock td.icon .icon-tip::before{content:"\f0eb";text-shadow:1px 1px 2px rgba(155,155,0,.8);color:#111}
+.admonitionblock td.icon .icon-warning::before{content:"\f071";color:#bf6900}
+.admonitionblock td.icon .icon-caution::before{content:"\f06d";color:#bf3400}
+.admonitionblock td.icon .icon-important::before{content:"\f06a";color:#bf0000}
+.conum[data-value]{display:inline-block;color:#fff!important;background:rgba(0,0,0,.8);border-radius:50%;text-align:center;font-size:.75em;width:1.67em;height:1.67em;line-height:1.67em;font-family:"Open Sans","DejaVu Sans",sans-serif;font-style:normal;font-weight:bold}
+.conum[data-value] *{color:#fff!important}
+.conum[data-value]+b{display:none}
+.conum[data-value]::after{content:attr(data-value)}
+pre .conum[data-value]{position:relative;top:-.125em}
+b.conum *{color:inherit!important}
+.conum:not([data-value]):empty{display:none}
+dt,th.tableblock,td.content,div.footnote{text-rendering:optimizeLegibility}
+h1,h2,p,td.content,span.alt,summary{letter-spacing:-.01em}
+p strong,td.content strong,div.footnote strong{letter-spacing:-.005em}
+p,blockquote,dt,td.content,td.hdlist1,span.alt,summary{font-size:1.0625rem}
+p{margin-bottom:1.25rem}
+.sidebarblock p,.sidebarblock dt,.sidebarblock td.content,p.tableblock{font-size:1em}
+.exampleblock>.content{background:#fffef7;border-color:#e0e0dc;box-shadow:0 1px 4px #e0e0dc}
+.print-only{display:none!important}
+@page{margin:1.25cm .75cm}
+@media print{*{box-shadow:none!important;text-shadow:none!important}
+html{font-size:80%}
+a{color:inherit!important;text-decoration:underline!important}
+a.bare,a[href^="#"],a[href^="mailto:"]{text-decoration:none!important}
+a[href^="http:"]:not(.bare)::after,a[href^="https:"]:not(.bare)::after{content:"(" attr(href) ")";display:inline-block;font-size:.875em;padding-left:.25em}
+abbr[title]{border-bottom:1px dotted}
+abbr[title]::after{content:" (" attr(title) ")"}
+pre,blockquote,tr,img,object,svg{page-break-inside:avoid}
+thead{display:table-header-group}
+svg{max-width:100%}
+p,blockquote,dt,td.content{font-size:1em;orphans:3;widows:3}
+h2,h3,#toctitle,.sidebarblock>.content>.title{page-break-after:avoid}
+#header,#content,#footnotes,#footer{max-width:none}
+#toc,.sidebarblock,.exampleblock>.content{background:none!important}
+#toc{border-bottom:1px solid #dddddf!important;padding-bottom:0!important}
+body.book #header{text-align:center}
+body.book #header>h1:first-child{border:0!important;margin:2.5em 0 1em}
+body.book #header .details{border:0!important;display:block;padding:0!important}
+body.book #header .details span:first-child{margin-left:0!important}
+body.book #header .details br{display:block}
+body.book #header .details br+span::before{content:none!important}
+body.book #toc{border:0!important;text-align:left!important;padding:0!important;margin:0!important}
+body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-break-before:always}
+.listingblock code[data-lang]::before{display:block}
+#footer{padding:0 .9375em}
+.hide-on-print{display:none!important}
+.print-only{display:block!important}
+.hide-for-print{display:none!important}
+.show-for-print{display:inherit!important}}
+@media amzn-kf8,print{#header>h1:first-child{margin-top:1.25rem}
+.sect1{padding:0!important}
+.sect1+.sect1{border:0}
+#footer{background:none}
+#footer-text{color:rgba(0,0,0,.6);font-size:.9em}}
+@media amzn-kf8{#header,#content,#footnotes,#footer{padding:0}}
+</style>
+</head>
+<body class="article toc2 toc-left">
+<div id="header">
+<h1>Resilient Distributed Space Computing: Operating Through DDIL</h1>
+<div class="details">
+<span id="author" class="author">Dr. Darren W. Pulsipher</span><br>
+<span id="revnumber">version 0.1,</span>
+<span id="revdate">December 4, 2026</span>
+</div>
+<div id="toc" class="toc2">
+<div id="toctitle">Table of Contents</div>
+<ul class="sectlevel1">
+<li><a href="#_executive_summary">1. Executive Summary</a></li>
+<li><a href="#_how_to_read_this_paper">2. How to Read This Paper</a></li>
+<li><a href="#_key_claims">3. Key Claims</a></li>
+<li><a href="#_the_ddil_operating_model">4. The DDIL Operating Model</a></li>
+<li><a href="#_the_sabr_architecture">5. The SABR Architecture</a>
+<ul class="sectlevel2">
+<li><a href="#_what_the_name_means">5.1. What the name means</a></li>
+<li><a href="#_the_architecture_in_plain_language">5.2. The architecture in plain language</a></li>
+<li><a href="#_what_happens_when_a_sabr_starts">5.3. What happens when a SABR starts</a></li>
+<li><a href="#_how_sabr_moves_data_and_models_through_the_edge">5.4. How SABR moves data and models through the edge</a></li>
+<li><a href="#_why_sabr_is_relevant_to_space_systems">5.5. Why SABR is relevant to space systems</a></li>
+</ul>
+</li>
+<li><a href="#_resilient_data_supply_chains">6. Resilient Data Supply Chains</a>
+<ul class="sectlevel2">
+<li><a href="#_data_product_lifecycle">6.1. Data-product lifecycle</a></li>
+<li><a href="#_priority_and_channel_policy">6.2. Priority and channel policy</a></li>
+<li><a href="#_provenance_travels_with_the_product">6.3. Provenance travels with the product</a></li>
+</ul>
+</li>
+<li><a href="#_synchronization_and_reconciliation">7. Synchronization and Reconciliation</a>
+<ul class="sectlevel2">
+<li><a href="#_synchronization_contract">7.1. Synchronization contract</a></li>
+<li><a href="#_reconciliation_sequence">7.2. Reconciliation sequence</a></li>
+<li><a href="#_conflict_classes_and_resolution">7.3. Conflict classes and resolution</a></li>
+<li><a href="#_state_data_and_model_synchronization">7.4. State, data, and model synchronization</a></li>
+<li><a href="#_reconciliation_observability">7.5. Reconciliation observability</a></li>
+</ul>
+</li>
+<li><a href="#_sabr_based_architectural_approach">8. SABR-Based Architectural Approach</a></li>
+<li><a href="#_control_trust_and_recovery">9. Control, Trust, and Recovery</a></li>
+<li><a href="#_space_use_cases">10. Space Use Cases</a>
+<ul class="sectlevel2">
+<li><a href="#_use_case_1_onboard_earth_observation_triage">10.1. Use Case 1: Onboard Earth-observation triage</a></li>
+<li><a href="#_use_case_2_distributed_space_domain_awareness_track_formation">10.2. Use Case 2: Distributed space-domain awareness track formation</a></li>
+<li><a href="#_use_case_3_relay_and_ground_segment_recovery_after_a_contact_gap">10.3. Use Case 3: Relay and ground-segment recovery after a contact gap</a></li>
+<li><a href="#_use_case_4_cislunar_or_remote_science_autonomous_operations">10.4. Use Case 4: Cislunar or remote-science autonomous operations</a></li>
+</ul>
+</li>
+<li><a href="#_evidence_and_next_conversation">11. Evidence and Next Conversation</a></li>
+<li><a href="#_conclusion">12. Conclusion</a></li>
+<li><a href="#_legal_notice">13. Legal Notice</a></li>
+<li><a href="#_references">References</a></li>
+</ul>
+</div>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div class="quoteblock abstract">
+<blockquote>
+<div class="paragraph">
+<p>Space missions increasingly depend on distributed sensing, computing, storage, and control across spacecraft, relays, ground systems, terrestrial edge nodes, and cloud or high-performance computing environments. These systems cannot assume continuous connectivity. They must continue useful work when communication is delayed, disrupted, intermittent, or limited (DDIL). This paper presents the Sentient Agent Bundle Resource (SABR) as an architectural pattern for moving governed applications, models, configuration, data-stream definitions, supporting services, and trust material across the edge. It explains how SABR can support local operation, prioritized data movement, model placement, synchronization, reconciliation, control, trust, and recovery. The paper distinguishes architecture principles from mission-qualified claims and concludes with bounded space use cases and a proof activity for mission-specific review.</p>
+</div>
+</blockquote>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_executive_summary"><a class="anchor" href="#_executive_summary"></a>1. Executive Summary</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Space missions distribute sensing, computing, storage, and control across spacecraft, relays, ground stations, terrestrial edge systems, and cloud or high-performance computing environments. These elements cannot assume continuous connectivity. They must continue useful work when communication is disconnected, disrupted, intermittent, or limited (DDIL).</p>
+</div>
+<div class="paragraph">
+<p>This paper treats DDIL as a normal operating condition. It uses the Sentient Agent Bundle Resource (SABR) project as a concrete architectural example. SABR packages an application, its models, configuration, stream definitions, and supporting services as one governed capability. That capability can then be operated and moved across distributed edge nodes under policy cite:[sabr,sabr-policy].</p>
+</div>
+<div class="paragraph">
+<p>SABR is not presented as a mission-qualified space system. It is a research source and design pattern. A mission must adapt, test, and approve the pattern for its own platforms, security boundaries, and operating authority.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_how_to_read_this_paper"><a class="anchor" href="#_how_to_read_this_paper"></a>2. How to Read This Paper</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The paper follows one path from problem to architecture:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>The problem:</strong> DDIL conditions interrupt the normal movement of data, models, commands, and operational state.</p>
+</li>
+<li>
+<p><strong>The pattern:</strong> SABR packages a capability and governs how it runs on a distributed edge node.</p>
+</li>
+<li>
+<p><strong>The movement model:</strong> data is captured, transformed, prioritized, buffered, delivered, and reconciled.</p>
+</li>
+<li>
+<p><strong>The space application:</strong> four use cases show how the pattern applies to Earth observation, space-domain awareness, recovery, and remote operations.</p>
+</li>
+<li>
+<p><strong>The article foundation:</strong> an appendix identifies the four approved claims that can be derived from this whitepaper.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The paper distinguishes between an architecture principle, a SABR pattern that illustrates the principle, and a space example that shows how the principle could be tested. The examples are not performance commitments.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Without the pattern</th>
+<th class="tableblock halign-left valign-top">With the SABR pattern</th>
+<th class="tableblock halign-left valign-top">Reader question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A model moves by itself.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A governed bundle moves with its application, configuration, streams, and trust requirements.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Can the capability run safely at the destination?</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data is treated as undifferentiated traffic.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data uses policy-defined streams, priorities, buffers, and provenance.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">What should move first, and why?</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Reconnection replays files.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Reconnection validates, orders, deduplicates, reconciles, and records outcomes.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">What state is now authoritative?</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Failure is inferred from a missing link.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Telemetry and audit expose decisions, custody, health, and unresolved conditions.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">What evidence supports the next decision?</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>The central design question is not how to eliminate disconnection. It is how to preserve mission value while disconnected, decide what must be retained or transformed locally, and reconcile state and data when communication returns.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_key_claims"><a class="anchor" href="#_key_claims"></a>3. Key Claims</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Disconnected operation is a first-class operating mode.</p>
+</li>
+<li>
+<p>A distributed edge capability should carry its executable logic, models, configuration, stream definitions, and trust material as a governed package.</p>
+</li>
+<li>
+<p>Resilient data systems need prioritization, buffering, provenance, reconciliation, and recovery.</p>
+</li>
+<li>
+<p>Space resilience claims require mission-specific evidence and qualified review.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_ddil_operating_model"><a class="anchor" href="#_the_ddil_operating_model"></a>4. The DDIL Operating Model</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>DDIL conditions are operating states with different consequences for data movement, control, and recovery:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Disconnected:</strong> a node cannot exchange data with an expected peer or authority and must rely on local policy, cached state, and local sensing.</p>
+</li>
+<li>
+<p><strong>Disrupted:</strong> communication exists but is unstable, delayed, asymmetric, congested, or subject to route or trust changes.</p>
+</li>
+<li>
+<p><strong>Intermittent:</strong> communication is available only during contact windows or recurring opportunities, requiring store-and-forward behavior.</p>
+</li>
+<li>
+<p><strong>Limited:</strong> communication is available but constrained by bandwidth, power, latency, contention, or cost, requiring prioritization and transformation.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The operating response should be explicit rather than improvised. A node should know which functions continue locally and which data products are retained. It should also know which results may be summarized, which controls require fresh authority, and which items are sent first when a link returns. Space networking guidance describes delay-tolerant and store-and-forward behavior for variable delays and intermittent links cite:[ccsds-dtn,nasa-dtn]. SABR adds decoupled data streams, local processing, and caching for later publication cite:[sabr].</p>
+</div>
+<div class="literalblock">
+<div class="title">[DDIL operating modes and recovery path]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam state {
+  BackgroundColor #E9F2FF
+  BorderColor #3B82F6
+  FontColor #172033
+}
+state "Connected" as Connected #EAF8F0
+state "Limited" as Limited #FFF6DC
+state "Disrupted" as Disrupted #FFF6DC
+state "Intermittent" as Intermittent #FFF6DC
+state "Local\nDegraded" as LocalDegraded #FFF6DC
+state "Disconnected" as Disconnected #FFF0F0
+state "Local\nOperation" as LocalOperation #E9F2FF
+state "Prioritized\nSync" as PrioritizedSync #E9F2FF
+[*] --&gt; Connected
+Connected --&gt; Limited : bandwidth, power, latency, or contention changes
+Connected --&gt; Disrupted : unstable or asymmetric path
+Connected --&gt; Intermittent : contact-window behavior
+Limited --&gt; LocalDegraded : local policy applies
+Disrupted --&gt; LocalDegraded : route or trust uncertainty
+Intermittent --&gt; LocalDegraded : contact unavailable
+LocalDegraded --&gt; Disconnected : no usable path
+Disconnected --&gt; LocalOperation : approved local functions continue
+LocalOperation --&gt; PrioritizedSync : link returns
+PrioritizedSync --&gt; LocalOperation : capacity remains constrained
+PrioritizedSync --&gt; Connected : critical state synchronized
+@enduml</pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_sabr_architecture"><a class="anchor" href="#_the_sabr_architecture"></a>5. The SABR Architecture</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_what_the_name_means"><a class="anchor" href="#_what_the_name_means"></a>5.1. What the name means</h3>
+<div class="paragraph">
+<p>SABR stands for <strong>Sentient Agent Bundle Resource</strong>. The project documentation also uses the plural <strong>Sentient Agent Bundle Resources</strong> when referring to the collection of resources or the larger framework. This paper uses <strong>SABR</strong> for both the architecture and a running instance when the context is clear.</p>
+</div>
+<div class="paragraph">
+<p>The name describes three ideas:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Sentient:</strong> the deployed capability can observe inputs, apply processing or inference, and produce results that support a mission decision. This does not mean that the system has unrestricted autonomy or human-like intelligence.</p>
+</li>
+<li>
+<p><strong>Agent:</strong> the capability performs a defined function on behalf of an operator or mission, such as filtering imagery, detecting an object, transforming a sensor stream, or maintaining a local track.</p>
+</li>
+<li>
+<p><strong>Bundle Resource:</strong> the capability is deployed with the resources required to operate: applications, models, configuration, stream definitions, supporting services, and security material. The bundle is the portable definition; the SABR is the running resource created from that definition.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>This distinction matters. A model by itself is not a deployable mission capability. It needs an application, input and output contracts, transformations, policies, security controls, hardware assumptions, and connections to the rest of the system. SABR treats these elements as one governed unit. The unit can then be moved, validated, and operated across heterogeneous nodes cite:[sabr].</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_the_architecture_in_plain_language"><a class="anchor" href="#_the_architecture_in_plain_language"></a>5.2. The architecture in plain language</h3>
+<div class="paragraph">
+<p>A SABR deployment can be understood as six cooperating parts:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>The bundle definition</strong> describes the application or service, model files, configuration, input and output streams, schemas, and deployment requirements.</p>
+</li>
+<li>
+<p><strong>The resource manager</strong> unpacks and starts the services needed by the bundle on a target node.</p>
+</li>
+<li>
+<p><strong>The stream manager</strong> creates and monitors the channels through which data enters and leaves the capability.</p>
+</li>
+<li>
+<p><strong>The policy engine</strong> decides which channels are created or activated, what data is prioritized, and what the capability is allowed to do under current conditions.</p>
+</li>
+<li>
+<p><strong>The security functions</strong> validate the node, bundle, streams, and keys before trusted operation is permitted.</p>
+</li>
+<li>
+<p><strong>The learning or mission data exchange</strong> connects the running capability to the data products, model updates, and feedback needed by the wider system.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The implementation may use containers, sidecars, a message or publish-subscribe system, secure storage, and local telemetry. The architectural point is the separation of concerns: the application performs mission work; the stream manager handles data movement; policy controls behavior; security establishes trust; and telemetry makes the result observable.</p>
+</div>
+<div class="literalblock">
+<div class="title">[The SABR architecture from portable bundle to trusted running capability]</div>
+<div class="content">
+<pre>@startuml
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName Arial
+rectangle "SABR bundle definition\napplication | models | configuration\nstream definitions | security material" as bundle #FFF6DC
+rectangle "Trusted running SABR resource" as resource #E9F2FF {
+  rectangle "Application\nmission function" as app #EAF8F0
+  rectangle "Model or algorithm\ninference and rules" as model #EAF8F0
+  rectangle "Stream manager\nchannels and custody" as streams
+  rectangle "Policy engine\npriority and authority" as policy
+  rectangle "Security + telemetry\ntrust and evidence" as trust
+  app -[hidden]right- model
+  streams -[hidden]right- policy
+  app --&gt; streams
+  model --&gt; streams
+  streams --&gt; trust
+  policy --&gt; trust
+}
+rectangle "Mission edge" as edge #EAF8F0 {
+  rectangle "Sensors and data" as sensors
+  rectangle "Relay or next hop" as relay
+  rectangle "Ground or cloud" as ground
+  rectangle "Operator view" as operator
+}
+bundle --&gt; resource : deploy + attest
+resource --&gt; edge : publish + subscribe
+policy --&gt; streams : channel rules
+trust --&gt; edge : secure transport + telemetry
+@enduml</pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_what_happens_when_a_sabr_starts"><a class="anchor" href="#_what_happens_when_a_sabr_starts"></a>5.3. What happens when a SABR starts</h3>
+<div class="paragraph">
+<p>The normal deployment flow is:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>A trusted authority selects a bundle for a target node.</p>
+</li>
+<li>
+<p>The node proves its identity and integrity, and the bundle is checked against the node&#8217;s policy and capabilities.</p>
+</li>
+<li>
+<p>The bundle is unpacked into its application, model, configuration, stream, and supporting-service components.</p>
+</li>
+<li>
+<p>The stream manager establishes the permitted input, output, learning, and administrative channels.</p>
+</li>
+<li>
+<p>The application begins processing local data and publishes results through those channels.</p>
+</li>
+<li>
+<p>Telemetry records resource state, stream health, model or configuration version, and operational events.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>If the node cannot reach the central authority, it does not automatically become uncontrolled. It uses the last approved policy and continues only the functions that policy permits locally. A later connection can deliver new policy, model, or configuration material, but activation still requires validation and authorization.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_how_sabr_moves_data_and_models_through_the_edge"><a class="anchor" href="#_how_sabr_moves_data_and_models_through_the_edge"></a>5.4. How SABR moves data and models through the edge</h3>
+<div class="paragraph">
+<p>SABR supports two related but different movements:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Data movement</strong> carries observations, telemetry, derived products, alerts, tracks, and feedback through prioritized streams. Data can be transformed locally, buffered when a link is unavailable, and forwarded when a permitted channel becomes available.</p>
+</li>
+<li>
+<p><strong>Capability movement</strong> carries the bundle that defines an application, model, stream, and configuration. The bundle can be moved to another node, but it should not become active until identity, integrity, compatibility, authority, and rollback conditions are satisfied.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The same edge node may therefore process data locally while waiting for a model update, transmit urgent results while deferring bulk data, or receive a bundle without activating it. This separation prevents a congested data path from forcing an unsafe control decision and prevents a successful file transfer from being mistaken for a valid deployment.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_why_sabr_is_relevant_to_space_systems"><a class="anchor" href="#_why_sabr_is_relevant_to_space_systems"></a>5.5. Why SABR is relevant to space systems</h3>
+<div class="paragraph">
+<p>Space systems face the same problem in a more demanding form. Data is produced in one place, useful processing may be needed somewhere else, and the path between them may be delayed, intermittent, limited, or unavailable. SABR provides a reusable way to package the capability, connect it to data streams, apply policy, and retain evidence. The space-specific application still requires mission qualification.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_resilient_data_supply_chains"><a class="anchor" href="#_resilient_data_supply_chains"></a>6. Resilient Data Supply Chains</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Resilient operation begins with treating data as a managed supply chain rather than as undifferentiated traffic. A mission system should identify where information is produced, what transformation is permitted at each node, which consumers depend on it, how long it remains useful, and what evidence must travel with it.</p>
+</div>
+<div class="paragraph">
+<p>The SABR documentation provides a useful pattern for this approach. Producers publish to data streams. Consumers subscribe without direct coupling. Stream functions can normalize, compress, aggregate, detect events, route, or prioritize data before delivery. A producer can continue operating and cache data when a consumer or network path is unavailable. This pattern maps well to spacecraft sensors, onboard processors, relay nodes, ground gateways, and mission applications cite:[sabr].</p>
+</div>
+<div class="sect2">
+<h3 id="_data_product_lifecycle"><a class="anchor" href="#_data_product_lifecycle"></a>6.1. Data-product lifecycle</h3>
+<div class="paragraph">
+<p>Each mission data product should move through an explicit lifecycle:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>Capture:</strong> acquire the observation, telemetry, command result, model output, or system event.</p>
+</li>
+<li>
+<p><strong>Classify:</strong> assign mission value, urgency, sensitivity, retention, and delivery constraints.</p>
+</li>
+<li>
+<p><strong>Transform:</strong> normalize, filter, compress, summarize, fuse, or classify the data using an approved function.</p>
+</li>
+<li>
+<p><strong>Buffer:</strong> retain the product and its metadata locally when the next consumer or link is unavailable.</p>
+</li>
+<li>
+<p><strong>Route:</strong> select a channel, next hop, or destination according to current policy and connectivity conditions.</p>
+</li>
+<li>
+<p><strong>Deliver:</strong> transmit the product with integrity, provenance, sequence, and custody information.</p>
+</li>
+<li>
+<p><strong>Reconcile:</strong> confirm whether the receiving system accepted, deferred, duplicated, transformed, or rejected it.</p>
+</li>
+<li>
+<p><strong>Expire or archive:</strong> remove, compact, or retain the product according to mission policy and evidentiary needs.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The lifecycle prevents a common failure mode in DDIL systems: treating successful transmission as equivalent to successful mission use. A product is not complete merely because it left a node. The system must know whether it arrived, whether it was trusted, whether it was applied, and whether a later version superseded it.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_priority_and_channel_policy"><a class="anchor" href="#_priority_and_channel_policy"></a>6.2. Priority and channel policy</h3>
+<div class="paragraph">
+<p>Priority should be defined by mission consequence, not only by data size or source system. A practical policy can distinguish command and safety information, urgent mission results, health and tracking data, routine products, model or configuration updates, and bulk or archival data. The exact classes are mission-specific, but the ordering and preemption rules must be explicit.</p>
+</div>
+<div class="paragraph">
+<p>SABR&#8217;s policy documentation describes data prioritization across the mesh, platforms, SABRs, and individual instances. It also describes differential channels, channel-creation policy, channel-activation policy, and data-prioritization policy as separate control concerns cite:[sabr-policy].</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Architecture concern</th>
+<th class="tableblock halign-left valign-top">Space interpretation</th>
+<th class="tableblock halign-left valign-top">Required evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Channel creation</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Define the logical path and data contract for command, safety, mission, health, model, and bulk streams.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Stream definitions, ownership, security domain, and destination authority.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Channel activation</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Open, close, defer, or reroute a channel based on contact, power, link quality, trust, and mission state.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Activation policy, telemetry inputs, and operator override rules.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data prioritization</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Order products for transmission and processing according to consequence, freshness, authority, and dependency.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Priority classes, aging rules, preemption behavior, and acceptance criteria.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Transformation</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Reduce or enrich data at the edge through approved filters, summaries, compression, fusion, or inference.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Algorithm or model identity, version, validation status, and provenance requirements.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Buffering and custody</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Preserve products locally with bounded storage, sequence information, retry state, and expiry behavior.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Queue limits, checkpoint design, retention policy, and loss handling.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="literalblock">
+<div class="title">[Priority and channel activation under constrained connectivity]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam activity {
+  BackgroundColor #E9F2FF
+  BorderColor #3B82F6
+  FontColor #172033
+}
+start
+:Read link, power,\nstorage,\ntrust, and mission telemetry;
+:Load current channel\nand priority policy;
+if (Safety or command traffic pending?) then (yes)
+  :Transmit P1 command\nand safety data;
+else (no)
+  :Evaluate mission results,\nhealth, tracks, models,\nand bulk data;
+endif
+:Activate the highest-value\npermitted channel;
+:Apply aging, expiry,\npreemption, and dependency rules;
+:Record queue, custody,\nand delivery outcomes;
+if (Capacity remains?) then (yes)
+  :Release next priority class;
+else (no)
+  :Retain backlog and wait\nfor next opportunity;
+endif
+stop
+@enduml</pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_provenance_travels_with_the_product"><a class="anchor" href="#_provenance_travels_with_the_product"></a>6.3. Provenance travels with the product</h3>
+<div class="paragraph">
+<p>Every transformed or synchronized product should carry enough metadata to answer: where did it originate, when was it observed, what processing occurred, which policy authorized that processing, which model or algorithm version was used, and which node asserted the result? Provenance should also identify uncertainty, time basis, data quality, and whether the product is raw, derived, summarized, or superseded.</p>
+</div>
+<div class="paragraph">
+<p>This lets an operator distinguish a late observation from a new observation, a duplicate from a retransmission, and a local result from a ground-authoritative result. It also reduces the risk of silently mixing products created under different policies, models, clocks, or security contexts.</p>
+</div>
+<div class="literalblock">
+<div class="title">[SABR data movement through a DDIL edge]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam activity {
+  BackgroundColor #E9F2FF
+  BorderColor #3B82F6
+  FontColor #172033
+}
+start
+:Capture observation,\ntelemetry, command, or event;
+:Classify mission value,\nurgency, sensitivity, retention, and expiry;
+:Transform with an approved\nfilter, model, compression,\nfusion, or summary;
+:Attach provenance, identity,\ntime, version, and custody metadata;
+if (Link and policy permit delivery?) then (yes)
+  :Select prioritized\nchannel and next hop;
+  :Deliver and record\nreceipt and outcome;
+else (no)
+  :Buffer locally with\ncheckpoint and retry state;
+endif
+:Reconcile accepted, deferred,\nduplicate, conflicted, or rejected state;
+stop
+@enduml</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_synchronization_and_reconciliation"><a class="anchor" href="#_synchronization_and_reconciliation"></a>7. Synchronization and Reconciliation</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Synchronization makes data, models, commands, and operational state sufficiently consistent for their intended use. It does not require every node to have identical state at every moment. In DDIL environments, nodes may have valid but incomplete views of the mission.</p>
+</div>
+<div class="paragraph">
+<p>Reconciliation begins when a node or channel becomes available. It continues until the receiving system has classified the backlog and established a known state. The process should preserve differences rather than hide them.</p>
+</div>
+<div class="sect2">
+<h3 id="_synchronization_contract"><a class="anchor" href="#_synchronization_contract"></a>7.1. Synchronization contract</h3>
+<div class="paragraph">
+<p>Every synchronized item should have a contract that defines:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>a stable identity and source authority;</p>
+</li>
+<li>
+<p>an observation, creation, or effective time and a clear time basis;</p>
+</li>
+<li>
+<p>a sequence, version, or checkpoint relationship;</p>
+</li>
+<li>
+<p>dependencies on other data, commands, policies, or models;</p>
+</li>
+<li>
+<p>integrity and provenance information;</p>
+</li>
+<li>
+<p>freshness, expiry, and replay rules;</p>
+</li>
+<li>
+<p>the intended consumer and security domain;</p>
+</li>
+<li>
+<p>the result states that can be returned: accepted, deferred, duplicated, superseded, rejected, or conflicted.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Without this contract, a reconnection can produce a technically successful transfer while leaving the mission with ambiguous state. The same item may be applied twice, a stale command may override a newer decision, or a derived product may be accepted without the source and transformation context required to trust it.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_reconciliation_sequence"><a class="anchor" href="#_reconciliation_sequence"></a>7.2. Reconciliation sequence</h3>
+<div class="paragraph">
+<p>The receiving system should execute reconciliation in visible stages:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>Discover:</strong> identify available peers, channels, policies, credentials, and current checkpoints.</p>
+</li>
+<li>
+<p><strong>Classify:</strong> sort incoming items by authority, priority, freshness, dependency, and security status.</p>
+</li>
+<li>
+<p><strong>Validate:</strong> verify identity, integrity, provenance, schema, time bounds, and policy authorization.</p>
+</li>
+<li>
+<p><strong>Deduplicate:</strong> compare identifiers, sequence numbers, hashes, and custody receipts before applying an item.</p>
+</li>
+<li>
+<p><strong>Order:</strong> apply items according to dependency and authority, not simply arrival order.</p>
+</li>
+<li>
+<p><strong>Resolve:</strong> use predefined rules for conflicts, late arrivals, supersession, and divergent local state.</p>
+</li>
+<li>
+<p><strong>Commit:</strong> write the accepted result and its decision record as an auditable state transition.</p>
+</li>
+<li>
+<p><strong>Report:</strong> return receipts and unresolved conditions so the sender and operators know what remains pending.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The sequence should be resumable. If the link fails during reconciliation, the node should restart from a checkpoint rather than repeat an uncontrolled replay. CCSDS describes the need for data accountability in disrupted space networks, while SABR&#8217;s policy model provides a useful basis for changing channel behavior and priority as conditions change cite:[ccsds-dtn,sabr-policy].</p>
+</div>
+<div class="literalblock">
+<div class="title">[Synchronization and reconciliation sequence]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam activity {
+  BackgroundColor #E9F2FF
+  BorderColor #3B82F6
+  FontColor #172033
+}
+start
+:Discover peer, channel,\npolicy, credentials, and checkpoint;
+:Classify backlog by authority,\npriority, freshness, and dependency;
+:Validate identity, integrity,\nprovenance, schema, time bounds, and policy;
+if (Duplicate?) then (yes)
+  :Acknowledge without reapplying;
+elseif (Stale or untrusted?) then (yes)
+  :Reject or quarantine;
+elseif (Conflict?) then (yes)
+  :Apply authority, version,\nor mission-priority rule;
+else (new valid item)
+  :Order by dependency and authority;
+endif
+:Commit decision and\nupdate checkpoint;
+:Report accepted, deferred, duplicate,\nrejected, and unresolved items;
+stop
+@enduml</pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_conflict_classes_and_resolution"><a class="anchor" href="#_conflict_classes_and_resolution"></a>7.3. Conflict classes and resolution</h3>
+<div class="paragraph">
+<p>Different data types require different reconciliation rules:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Conflict class</th>
+<th class="tableblock halign-left valign-top">Example</th>
+<th class="tableblock halign-left valign-top">Default resolution approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Duplicate</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The same observation or command is received more than once.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Detect by stable identity and hash; acknowledge without reapplying.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Late but valid</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">An observation arrives after a derived track or summary was produced.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Preserve the late item, mark affected products, and trigger bounded recomputation if policy permits.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Competing state</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Two nodes changed a shared configuration while disconnected.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Apply authority, version, or mission-priority rules; preserve the losing state and decision reason.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Stale or expired</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A command or policy arrives after its validity window.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Reject or quarantine; record the reason and notify the responsible authority.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Untrusted or malformed</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A product fails signature, attestation, schema, or provenance checks.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Do not apply; retain evidence according to security and incident policy.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Derived-data divergence</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Nodes used different models, parameters, or source data to produce results.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Preserve both provenance chains and require an approved comparison or reprocessing decision.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>The goal is not to force one universal conflict algorithm. The goal is to define conflict classes and decision rights before the contact gap occurs.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_state_data_and_model_synchronization"><a class="anchor" href="#_state_data_and_model_synchronization"></a>7.4. State, data, and model synchronization</h3>
+<div class="paragraph">
+<p>Data synchronization should be separated from command and control synchronization. A node may be allowed to transmit a low-priority data backlog while it is not authorized to accept a new flight-software image, model, security policy, or control command. Similarly, an updated model may require validation against local hardware, data schema, and policy before it can replace the active model.</p>
+</div>
+<div class="paragraph">
+<p>SABR&#8217;s architecture treats application definitions, models, stream definitions, configurations, and security material as deployable elements that must be validated before operation. SPACE-02 extends that principle into a mission rule: synchronization may move a package, but activation requires independent validation of identity, integrity, compatibility, authority, and rollback behavior cite:[sabr,sabr-security].</p>
+</div>
+<div class="literalblock">
+<div class="title">[Governed movement of a model or application bundle]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam activity {
+  BackgroundColor #E9F2FF
+  BorderColor #3B82F6
+  FontColor #172033
+}
+start
+:Authority approves and\nsigns bundle;
+:Prioritize transport, buffer,\nretransmit, and record custody;
+:Target node verifies identity,\nsignature, compatibility,\npolicy, and provenance;
+if (Validation and authorization succeed?) then (yes)
+  :Activate application, model,\nconfiguration, and streams;
+  :Publish health, version,\nand outcome telemetry;
+else (no)
+  :Quarantine bundle;
+  :Preserve provenance, report decision,\nand keep approved version active\nwhen policy permits;
+endif
+stop
+@enduml</pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_reconciliation_observability"><a class="anchor" href="#_reconciliation_observability"></a>7.5. Reconciliation observability</h3>
+<div class="paragraph">
+<p>Operators need more than a link-up indicator. Useful measures include backlog age, queue depth, bytes awaiting transmission, retransmission count, accepted and rejected items, unresolved conflicts, checkpoint age, stale-item rate, provenance failures, and time to reach an operationally sufficient state. SABR&#8217;s Admin Stream and dashboard concepts support this visibility, but the exact telemetry and retention requirements remain mission-specific cite:[sabr-security].</p>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_sabr_based_architectural_approach"><a class="anchor" href="#_sabr_based_architectural_approach"></a>8. SABR-Based Architectural Approach</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The preceding section explained the SABR components. This section maps them to the broader space architecture. SPACE-02 uses SABR as a pattern source. It uses Intel&#8217;s public space and edge material as contextual evidence for onboard processing, resilient compute, and reconfigurable communications. Intel describes PhiSat-1 as an example of onboard AI processing for Earth-observation filtering. Its public space-computing material also describes space-grade processing under size, weight, power, and survivability constraints cite:[intel-phisat,intel-starfire]. Intel&#8217;s Space-BACN material illustrates the need for reconfigurable, interoperable communications across satellite constellations cite:[intel-spacebacn]. These sources inform the architecture; they are not mission qualification evidence.</p>
+</div>
+<div class="paragraph">
+<p>The proposed architecture has five cooperating planes:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Mission-intent plane:</strong> objectives, priorities, authorities, safety constraints, and acceptable degraded modes.</p>
+</li>
+<li>
+<p><strong>Policy and control plane:</strong> channel definitions, activation rules, data priorities, workload authorization, synchronization rules, and rollback decisions.</p>
+</li>
+<li>
+<p><strong>Data and compute plane:</strong> sensors, stream producers, transformations, buffers, models, applications, and mission consumers distributed across nodes.</p>
+</li>
+<li>
+<p><strong>Connectivity plane:</strong> physical links, relays, intersatellite paths, ground gateways, delay-tolerant transport, and store-and-forward custody.</p>
+</li>
+<li>
+<p><strong>Trust and observability plane:</strong> identity, attestation, encryption, provenance, health, telemetry, audit, operator views, and evidence retention.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The planes are logically distinct even when implemented on the same spacecraft, relay, or ground system. This separation makes it possible to degrade one capability while preserving others. For example, the connectivity plane may be unavailable while the data and compute plane continues local processing; the data plane may remain active while the control plane refuses an unauthorized model update; or the trust plane may quarantine a product while preserving its provenance for investigation.</p>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>@startuml
+skinparam componentStyle rectangle
+skinparam rectangle {
+  BorderColor #667085
+  FontColor #172033
+}
+rectangle "Mission intent" as intent #FFF6DC
+rectangle "Policy + control" as control #E9F2FF
+rectangle "Data + compute" as data #EAF8F0
+rectangle "Connectivity" as net #E9F2FF
+rectangle "Trust + observability" as trust #F3E8FF
+intent --&gt; control : priorities + authority
+control --&gt; data : execute + transform
+control --&gt; net : channel + route policy
+data &lt;--&gt; net : products + custody
+trust ..&gt; control : authorize + attest
+trust ..&gt; data : provenance + integrity
+trust ..&gt; net : secure transport + telemetry
+data --&gt; intent : mission evidence
+net --&gt; intent : link + contact state
+@enduml</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The architecture should be evaluated by asking four questions for each mission function: what must continue locally, what may be transformed or discarded, what must be synchronized first, and what evidence proves that the resulting state is trustworthy?</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_control_trust_and_recovery"><a class="anchor" href="#_control_trust_and_recovery"></a>9. Control, Trust, and Recovery</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Resilience is not only a transport problem. A node may have a working link and still be unable to accept a workload, data product, model, or command because identity, authorization, integrity, provenance, or policy conditions are not satisfied.</p>
+</div>
+<div class="paragraph">
+<p>Control and trust include signed policies, node and workload identity, attestation where available, encrypted data streams, protected key material, provenance records, and auditable decisions. These controls align with the CCSDS security architecture for confidentiality, integrity, authentication, and authorization across space and ground systems cite:[ccsds-security]. Recovery must record what was received, applied, conflicted, rejected, or left pending. SABR&#8217;s research describes per-stream security, secure key storage, attestation, channel policies, and telemetry-based visibility cite:[sabr-security].</p>
+</div>
+<div class="literalblock">
+<div class="title">[Trust, authorization, and evidence loop]</div>
+<div class="content">
+<pre>@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangle {
+  BorderColor #667085
+  FontColor #172033
+}
+rectangle "Mission authority\npolicy + decision rights" as authority #FFF6DC
+rectangle "Node identity\nattestation + secure boot" as identity #E9F2FF
+rectangle "Bundle and stream\nvalidation" as validate #E9F2FF
+rectangle "Running capability\napplication + model" as runtime #EAF8F0
+rectangle "Telemetry and audit\nhealth + provenance" as evidence #EAF8F0
+rectangle "Operator review\naccept, change, quarantine" as review #FFF6DC
+authority --&gt; validate : permitted scope
+identity --&gt; validate : trusted platform
+validate --&gt; runtime : activate if valid
+runtime --&gt; evidence : outcomes + state
+evidence --&gt; review : visible evidence
+review --&gt; authority : feedback + approval
+review --&gt; validate : recheck or rollback
+validate --&gt; evidence : decision + reason
+@enduml</pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_space_use_cases"><a class="anchor" href="#_space_use_cases"></a>10. Space Use Cases</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The following use cases are bounded architecture scenarios. Each one has three layers: the architecture principle, the SABR pattern that makes the principle concrete, and the evidence needed to test it. The examples do not establish mission performance, operational authority, or vendor capability.</p>
+</div>
+<div class="sect2">
+<h3 id="_use_case_1_onboard_earth_observation_triage"><a class="anchor" href="#_use_case_1_onboard_earth_observation_triage"></a>10.1. Use Case 1: Onboard Earth-observation triage</h3>
+<div class="paragraph">
+<p>An Earth-observation spacecraft collects imagery or sensor data while its downlink is unavailable or limited. The spacecraft applies an approved local transformation to identify mission-relevant observations, creates a compact result with provenance, and retains the source data according to local storage policy. Onboard Earth-observation processing has been used to reduce the amount of data that must be downlinked and to produce more timely information cite:[esa-onboardai,intel-phisat].</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>DDIL condition:</strong> intermittent or limited contact with relay and ground systems.</p>
+</li>
+<li>
+<p><strong>Local behavior:</strong> continue collection and bounded classification; prioritize alerts and compact data products over bulk imagery.</p>
+</li>
+<li>
+<p><strong>Synchronization behavior:</strong> transmit urgent results and health information first; send retained source data and model updates only when capacity and policy permit.</p>
+</li>
+<li>
+<p><strong>Recovery question:</strong> can operators determine which observations were processed locally, which model or rule was used, what was transmitted, and what remains unsent?</p>
+</li>
+<li>
+<p><strong>Evidence needed:</strong> a representative data set, contact-window profile, storage budget, approved transformation, prioritization policy, and operator acceptance criteria.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_use_case_2_distributed_space_domain_awareness_track_formation"><a class="anchor" href="#_use_case_2_distributed_space_domain_awareness_track_formation"></a>10.2. Use Case 2: Distributed space-domain awareness track formation</h3>
+<div class="paragraph">
+<p>A constellation or distributed sensor network observes objects during periods when not all nodes can reach one another or a ground authority. Each node detects and classifies locally, preserves signed observations, and maintains enough context to avoid losing mission-relevant tracks during contact gaps. NASA identifies onboard processing, autonomous systems, debris tracking, and collision avoidance as relevant small-spacecraft capabilities cite:[nasa-avionics,nasa-autongc].</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>DDIL condition:</strong> disrupted or intermittent intersatellite and ground connectivity with asymmetric contact opportunities.</p>
+</li>
+<li>
+<p><strong>Local behavior:</strong> create observation records, preserve provenance and time context, maintain local tracks, and avoid treating missing peer data as proof of absence.</p>
+</li>
+<li>
+<p><strong>Synchronization behavior:</strong> exchange prioritized observations and track updates first; reconcile duplicate, late, or conflicting observations when shared state becomes available.</p>
+</li>
+<li>
+<p><strong>Recovery question:</strong> can the system explain why a track was created, changed, merged, delayed, or rejected after reconnection?</p>
+</li>
+<li>
+<p><strong>Evidence needed:</strong> observation and track schemas, clock and time-handling assumptions, conflict rules, retention policy, link schedule, and qualified mission review.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_use_case_3_relay_and_ground_segment_recovery_after_a_contact_gap"><a class="anchor" href="#_use_case_3_relay_and_ground_segment_recovery_after_a_contact_gap"></a>10.3. Use Case 3: Relay and ground-segment recovery after a contact gap</h3>
+<div class="paragraph">
+<p>A spacecraft, relay, or ground gateway returns after a prolonged communication outage with a backlog of commands, telemetry, mission results, and software or model updates. The system must recover without causing a network storm or applying stale or unauthorized state. CCSDS requirements include accountability for data in the network and policy-controlled priority or queue changes during retransmission cite:[ccsds-dtn]. SABR&#8217;s policy material similarly describes differential channels, activation policies, and prioritization to control synchronization under changing DDIL conditions cite:[sabr-policy].</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>DDIL condition:</strong> disconnected operation followed by a constrained reconnection window.</p>
+</li>
+<li>
+<p><strong>Local behavior:</strong> maintain bounded queues, preserve ordering and authority metadata, continue safe local operation, and reject expired or unverifiable items.</p>
+</li>
+<li>
+<p><strong>Synchronization behavior:</strong> activate policy-defined channels, transmit command and safety data before bulk data, use differential transfer where possible, and reconcile state before declaring the node current.</p>
+</li>
+<li>
+<p><strong>Recovery question:</strong> can the system resume from a known checkpoint and show which items were applied, deferred, duplicated, or rejected?</p>
+</li>
+<li>
+<p><strong>Evidence needed:</strong> backlog classes, priority policy, checkpoint and replay design, stale-data rules, key and certificate lifecycle, and a controlled reconnection test.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_use_case_4_cislunar_or_remote_science_autonomous_operations"><a class="anchor" href="#_use_case_4_cislunar_or_remote_science_autonomous_operations"></a>10.4. Use Case 4: Cislunar or remote-science autonomous operations</h3>
+<div class="paragraph">
+<p>A remote spacecraft, surface node, or science platform performs a time-sensitive observation or experiment while round-trip communication delay prevents continuous supervision. Local operators or autonomy rules select the highest-value work, preserve raw and derived data, and defer noncritical coordination until a later contact opportunity. NASA&#8217;s deep-space autonomy work describes onboard navigation and operations that reduce dependence on continuous ground updates, while Gateway planning includes autonomous operations and delay-tolerant networking for cislunar relay environments cite:[nasa-astronav,nasa-gateway].</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>DDIL condition:</strong> long delay, intermittent contact, and limited ability to obtain timely command confirmation.</p>
+</li>
+<li>
+<p><strong>Local behavior:</strong> execute a bounded plan under pre-approved authority, detect unsafe or out-of-policy conditions, and preserve enough raw context to support later review.</p>
+</li>
+<li>
+<p><strong>Synchronization behavior:</strong> send health, safety, exception, and high-value science products before lower-priority data; reconcile planned versus actual execution after contact returns.</p>
+</li>
+<li>
+<p><strong>Recovery question:</strong> can mission personnel reconstruct the decision path and determine whether local autonomy stayed within approved limits?</p>
+</li>
+<li>
+<p><strong>Evidence needed:</strong> authority boundaries, autonomy rules, exception handling, data-priority classes, delayed-command behavior, and a mission-operations review.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_evidence_and_next_conversation"><a class="anchor" href="#_evidence_and_next_conversation"></a>11. Evidence and Next Conversation</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The first proof activity should select one use case and exercise one bounded contact-gap scenario. The test should define the initial state, the connectivity loss or constraint, the local behavior that is permitted, the data and control priorities, the reconnection sequence, and the evidence required for acceptance.</p>
+</div>
+<div class="paragraph">
+<p>At minimum, the proof should show:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Useful local operation continues within approved authority.</p>
+</li>
+<li>
+<p>Data products retain provenance and can be classified by mission priority.</p>
+</li>
+<li>
+<p>Reconnection does not overwhelm the available link or apply unauthorized state.</p>
+</li>
+<li>
+<p>Duplicate, late, conflicting, and rejected items are visible and reviewable.</p>
+</li>
+<li>
+<p>Operators can explain the resulting mission state and remaining uncertainty.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The proof is an architecture validation activity, not a qualification test. Mission-specific claims require approved source material, technical review, and evidence from the relevant platform and operational authority.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_conclusion"><a class="anchor" href="#_conclusion"></a>12. Conclusion</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Resilient distributed computing in space is an operating discipline, not a single networking feature. The mission must define useful work during disconnection. It must also define data priorities, local authority, and state reconciliation when communication returns.</p>
+</div>
+<div class="paragraph">
+<p>The SABR patterns provide a practical vocabulary for this discipline: decoupled data streams, local transformation, policy-driven channels, prioritized movement, protected deployment, and observable synchronization. Space networking standards and public NASA and Intel material provide complementary evidence that onboard processing, delay-tolerant communications, autonomous operation, and interoperable links are relevant architectural concerns. The next step is a mission-specific proof that measures these behaviors under a bounded DDIL scenario and records the evidence required for technical review.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_legal_notice"><a class="anchor" href="#_legal_notice"></a>13. Legal Notice</h2>
+<div class="sectionbody">
+<div class="paragraph legal-notice">
+<p>This white paper is provided for informational and educational purposes. It presents an architecture and decision framework for discussion and does not constitute legal, security, operational, financial, or professional advice. Organizations should evaluate the ideas against their own policies, contracts, laws, regulations, risk tolerances, and qualified professional guidance. The author and publisher make no warranty that the information is complete, current, or suitable for a particular use. Readers are responsible for decisions, controls, and outcomes arising from their use of the ideas in this paper.</p>
+</div>
+<div class="paragraph">
+<p>References to SABR, Intel, NASA, CCSDS, ESA, and other organizations or technologies are provided for research and architectural context. They do not imply endorsement, qualification, sponsorship, or operational approval of the architecture described here. Mission-specific claims require review and evidence from the relevant platform and authority.</p>
+</div>
+<div class="paragraph">
+<p>Copyright &#169; 2026 Paidar Systems LLC. All rights reserved.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_references"><a class="anchor" href="#_references"></a>References</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>bibliography::[]</p>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<div id="footer-text">
+Version 0.1<br>
+Last updated 2026-12-05 04:06:44 UTC
+</div>
+</div>
+</body>
+</html>
