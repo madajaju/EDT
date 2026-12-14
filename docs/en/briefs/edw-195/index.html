@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="https://embracingdigital.org/" />
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Dynamic Title / Meta -->
+    <title>AI Gov, ransomware, and edge control | Embracing Digital This Week</title>
+    <meta name="description" content="Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time...">
+    
+    
+    <link rel="canonical" href="https://embracingdigital.org/en/briefs/edw-195/">
+    
+
+    <!-- Preconnect & CSS -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" type="image/x-icon">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Gov, ransomware, and edge control | Embracing Digital This Week">
+    <meta property="og:description" content="Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time...">
+    <meta property="og:url" content="https://embracingdigital.org/en/briefs/edw-195/">
+    <meta property="og:image" content="https://embracingdigital.org/images/logo.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Gov, ransomware, and edge control | Embracing Digital This Week">
+    <meta name="twitter:description" content="Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time...">
+    <meta name="twitter:image" content="https://embracingdigital.org/images/logo.png">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P4XHVE79DL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-P4XHVE79DL');
+    </script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"Organization",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "logo":"https://embracingdigital.org/images/logo.png",
+            "sameAs":[
+                "https://www.youtube.com/@embracingdigital",
+                "https://www.linkedin.com/company/embracingdigital"
+            ]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"WebSite",
+            "name":"Embracing Digital Transformation",
+            "url":"https://embracingdigital.org/",
+            "potentialAction":{
+                "@type":"SearchAction",
+                "target":"https://embracingdigital.org/en/search.html?query={query}",
+                "query-input":"required name=query"
+            }
+        }
+    </script>
+</head>
+
+<body>
+<header class="site-header" role="banner">
+    <div class="header-inner">
+        <!-- Brand -->
+        <div class="brand">
+            <a class="brand-link" href="/en/home/" aria-label="Embracing Digital home">
+                <img src="/images/logo.png" alt="Embracing Digital Transformation logo" class="site-icon">
+                <span class="brand-text">Embracing Digital</span>
+            </a>
+        </div>
+    </div>
+
+    <nav id="primary-nav" aria-label="Primary">
+        <!-- Main nav (left) -->
+        <ul class="nav-main">
+            <li>
+                <a href="/en/home/"
+                >
+                Home
+                </a>
+            </li>
+
+            <!-- Guidance (Shows / weekly arc) -->
+            <li class="dropdown">
+                <a href="/en/shows/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Guidance
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/en/briefs/">
+                            Briefings (EDTW)
+                            <small class="nav-note">What changed</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/episodes/">
+                            Interviews (EDT)
+                            <small class="nav-note">How others did it</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/briefs/deepdives.html">
+                            Architectural Deep Dives
+                            <small class="nav-note">What to do next</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- Learn (Documentation / learning library) -->
+            <li class="dropdown">
+                <a href="/en/digital-transformation/"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Learn
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/">
+                            Digital Transformation
+                            <small class="nav-note">Overview</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/pillars/">
+                            Pillars
+                            <small class="nav-note">AI, Cyber, Data, Edge, Computing, Comms</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/odxa/">
+                            ODXA
+                            <small class="nav-note">Domains &amp; mappings</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/whitepapers/">
+                            Whitepapers
+                            <small class="nav-note">Monthly canonical synthesis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/digital-transformation/articles/">
+                            Articles
+                            <small class="nav-note">Explainers &amp; analysis</small>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="/en/lectures/">
+                            Lectures (DTA)
+                            <small class="nav-note">Learning series</small>
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/en/intelligence/"
+                >
+                Intelligence
+                </a>
+            </li>
+
+            <!-- Community -->
+            <li class="dropdown">
+                <a href="/en/community.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                Community
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/en/community.html">Community</a></li>
+                    <li role="none"><a role="menuitem" href="/en/newsletter.html">Newsletter</a></li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.patreon.com/embracingdigital" target="_blank" rel="noopener">
+                            Patreon
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a role="menuitem" href="https://www.linkedin.com/company/embracing-digital-transformation" target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- About (also holds Sponsors + Shop to keep top-level count low) -->
+            <li class="dropdown">
+                <a href="/en/about.html"
+                   aria-haspopup="true"
+                   aria-expanded="false"
+                >
+                About
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a role="menuitem" href="/en/about.html">About</a></li>
+                    <li role="none"><a role="menuitem" href="/en/host.html">Host</a></li>
+                    <li role="none"><a role="menuitem" href="/en/sponsors/">Sponsors</a></li>
+                    <li role="none"><a role="menuitem" href="https://6704f0-2.myshopify.com/" target="_blank" rel="noopener">Shop</a></li>
+                </ul>
+            </li>
+
+            <!-- Search -->
+            <li>
+                <a href="/en/search.html"
+                >
+                Search
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main id="content" class="brief-editorial">
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/briefs/">Embracing Digital This Week</a></li>
+            <li aria-current="page">AI Gov, ransomware, and edge control | EDTW #195</li>
+        </ol>
+    </nav>
+
+    <!-- HERO -->
+    <section class="brief-hero">
+        <div class="brief-hero-main">
+            <h1>
+                Embracing Digital This Week
+                <span class="brief-date">— AI Gov, ransomware, and edge control | EDTW #195</span>
+            </h1>
+
+            <!-- At a glance / summary -->
+            <div class="brief-glance">
+                
+                    <p>Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time...</p>
+
+                
+            </div>
+
+            <!-- CTAs -->
+            <div class="brief-ctas">
+                
+                    <a class="listen-now" href="https://youtu.be/lDQWzqrTx4Q" target="_blank" rel="noopener">
+                        Watch Now
+                    </a>
+                
+                
+                    <a class="listen-now" href="https://share.transistor.fm/s/d4ef8fed" target="_blank" rel="noopener">
+                        Listen Now
+                    </a>
+                
+                <a class="listen-now" href="en/newsletter.html"></a>
+                <a class="listen-now" href="en/community.html"></a>
+            </div>
+            <!-- Chips: prefer explicit tags, otherwise pillar anchors -->
+            
+        </div>
+        <div class="brief-hero-side" aria-label="Episode media">
+            
+                <div class="media-item media-video" aria-label="Episode media">
+                    
+                        <div class="video-embed">
+                            
+
+                            <iframe width="560" height="315"
+                                    src="https://www.youtube.com/embed/lDQWzqrTx4Q"
+                                    title="YouTube video player" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                </div>
+                
+
+                
+                    <div class="media-item media-audio">
+                        <div class="audio-embed">
+                            
+                            <iframe
+                                    width="100%"
+                                    height="180"
+                                    frameborder="0"
+                                    scrolling="no"
+                                    src="https://share.transistor.fm/e/d4ef8fed"
+                                    title="Embracing Digital This Week audio"
+                                    loading="lazy"
+                            ></iframe>
+
+                        </div>
+                        <!-- brief.listen_embed can be the HTML Transistor.fm gives you -->
+                        
+                    </div>
+                
+        </div>
+        
+        </div>
+    </section>
+
+    
+        <article class="brief-episode-article">
+            <h1>AI Gov, ransomware, and edge control</h1>
+<h2>Top Stories</h2>
+<h3>AI, encryption, and security leaders face a new risk wave</h3>
+<p>Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time, governments are sharpening their focus on AI-enabled threats. For businesses, this is a reminder that AI adoption must be governed, not improvised, if operations are to stay resilient.</p>
+<h3>UK Moves to Ban Public Ransomware Payments</h3>
+<p>Britain is preparing a crackdown that would bar public sector bodies from paying ransomware gangs. The plan also targets certain private firms, which may face reporting duties or payment restrictions. Officials say the aim is to reduce criminal profits and push stronger defenses. It also signals that cyber response is becoming a governance issue, not just an IT issue. That matters because digital resilience now depends on policy, process, and disciplined risk decisions.</p>
+<h3>Edge AI moves from pilots to real-world control</h3>
+<p>Edge AI is shifting from demos to operational systems. Rockwell Automation and Nvidia showed fully offline PLC AI agents running at the edge, reducing dependence on the cloud. That matters for factories and other critical sites that need low latency and resilience. It also reflects a larger change in how teams work, with governance and process design now central to adoption. Businesses that plan this shift will move faster and with more control.</p>
+<h2>Pillar Briefs</h2>
+<h2>Artificial Intelligence</h2>
+<h3>AI, encryption, and security leaders face a new risk wave</h3>
+<p>Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time, governments are sharpening their focus on AI-enabled threats. For businesses, this is a reminder that AI adoption must be governed, not improvised, if operations are to stay resilient.</p>
+<p><img src="images/artificial-intelligence-1.png" alt="AI, encryption, and security leaders face a new risk wave"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a></li>
+<li><a href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html">https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html</a></li>
+<li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html">https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html</a></li>
+</ul>
+<h3>Government agencies push to become AI-augmented</h3>
+<p>Public sector leaders are moving from AI experimentation to workforce transformation. Training efforts are helping employees use AI to improve routine work, speed analysis, and redesign processes. The bigger shift is governance. Agencies are learning that AI changes how work gets done, not just which tools are used. That matters because digital transformation now depends on building new operating models, not simply adding software.</p>
+<p><img src="images/artificial-intelligence-2.png" alt="Government agencies push to become AI-augmented"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.bbc.com/news/articles/cq4gnw481y3mo">https://www.bbc.com/news/articles/cq4gnw481y3mo</a></li>
+</ul>
+<h3>Tech giants race to build the infrastructure behind AI</h3>
+<p>The AI boom is driving massive investment in the physical backbone of digital services. Google’s planned Georgia data center campus signals how cloud and AI demand is reshaping energy use, compute capacity, and local economies. The scale of these projects shows that AI is no longer just a software story. It is becoming an infrastructure strategy, and business leaders need to plan for that shift now.</p>
+<p><img src="images/artificial-intelligence-3.png" alt="Tech giants race to build the infrastructure behind AI"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215">https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215</a></li>
+</ul>
+<h2>Cybersecurity</h2>
+<h3>UK Moves to Ban Public Ransomware Payments</h3>
+<p>Britain is preparing a crackdown that would bar public sector bodies from paying ransomware gangs. The plan also targets certain private firms, which may face reporting duties or payment restrictions. Officials say the aim is to reduce criminal profits and push stronger defenses. It also signals that cyber response is becoming a governance issue, not just an IT issue. That matters because digital resilience now depends on policy, process, and disciplined risk decisions.</p>
+<p><img src="images/cybersecurity-1.png" alt="UK Moves to Ban Public Ransomware Payments"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/">https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</a></li>
+</ul>
+<h3>DoorDash Faces Scrutiny After Data Breach</h3>
+<p>DoorDash is dealing with a data breach that exposed personal information after attackers used social engineering against a third party. The company says it contained the incident and is reviewing what was accessed. The case is a reminder that vendors and partners can widen the attack surface, especially as firms add more digital tools and AI-enabled workflows. It matters because secure transformation now requires tighter identity controls, vendor oversight, and faster response playbooks.</p>
+<p><img src="images/cybersecurity-2.png" alt="DoorDash Faces Scrutiny After Data Breach"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/">https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</a></li>
+</ul>
+<h3>Cybersecurity Stocks Gain as Risk Appetite Shifts</h3>
+<p>Investors are leaning into cybersecurity shares as concerns over encryption, breaches, and broader digital risk grow. The trade has also featured a weaker appetite for bitcoin, reflecting how security fears can move markets as well as operations. For executives, the message is clear: cyber risk is now a board-level business issue tied to trust, continuity, and capital allocation. That matters because resilience is becoming a core requirement of digital transformation.</p>
+<p><img src="images/cybersecurity-3.png" alt="Cybersecurity Stocks Gain as Risk Appetite Shifts"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html">https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html</a></li>
+</ul>
+<h2>Edge Computing</h2>
+<h3>Edge AI moves from pilots to real-world control</h3>
+<p>Edge AI is shifting from demos to operational systems. Rockwell Automation and Nvidia showed fully offline PLC AI agents running at the edge, reducing dependence on the cloud. That matters for factories and other critical sites that need low latency and resilience. It also reflects a larger change in how teams work, with governance and process design now central to adoption. Businesses that plan this shift will move faster and with more control.</p>
+<p><img src="images/edge-computing-1.png" alt="Edge AI moves from pilots to real-world control"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://mlq.ai/news/rockwell-automation-and-nvidia-demo-fully-offline-plc-ai-agents-on-edge/">https://mlq.ai/news/rockwell-automation-and-nvidia-demo-fully-offline-plc-ai-agents-on-edge/</a></li>
+</ul>
+<h3>Tactical edge computing gets smarter and more connected</h3>
+<p>The tactical edge is becoming a coordination problem as much as a hardware one. New work on compute orchestration and data integration is aimed at helping systems share information faster in harsh, disconnected environments. That is important for defense, emergency response, and other public missions where downtime is not an option. The trend shows why organizations must redesign workflows and governance together, not treat AI as a bolt-on tool for the future.</p>
+<p><img src="images/edge-computing-2.png" alt="Tactical edge computing gets smarter and more connected"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.executivegov.com/articles/diu-compute-orchestration-data-integration-software-tactical-edge">https://www.executivegov.com/articles/diu-compute-orchestration-data-integration-software-tactical-edge</a></li>
+</ul>
+<h3>Industrial edge hardware targets AI at the source</h3>
+<p>Industrial edge computing is getting smaller, faster, and more practical. Congatec’s Pico-ITX single-board computer is built to support edge AI in compact environments where space, power, and reliability matter. That suits manufacturing, automation, and field deployments that need local processing close to machines and sensors. As edge AI grows, leaders must rethink operating models and oversight so technology improves work instead of simply adding complexity.</p>
+<p><img src="images/edge-computing-3.png" alt="Industrial edge hardware targets AI at the source"></p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai/">https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai/</a></li>
+</ul>
+<h2>Embracing Digital Transformation</h2>
+<h3>AI governance moves to the center of digital transformation</h3>
+<p>The latest Embracing Digital Transformation episodes put governance at the center of AI adoption, arguing that organizations can no longer treat AI as a bolt-on tool. One episode focused on AI agents and the need for policy enforcement at the point of execution, with action-level controls, logging, and trusted oversight replacing assumptions of default trust. The other framed cybersecurity as an enterprise risk issue, warning that identity, AI, and risk management cannot remain in separate silos if organizations want resilience.</p>
+<p>That message aligns with this week&#39;s news on public sector AI training and broader concerns about digital risk. As government teams move toward becoming AI-augmented, the focus is shifting from experimentation to redesigning work, processes, and governance. At the same time, reports on ransomware policy, vendor-driven breaches, and rising investor attention to cybersecurity reinforce the same conclusion: digital transformation now depends on disciplined control of identity, authority, and risk, not simply on deploying more software.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://share.transistor.fm/s/480c9ee9">https://share.transistor.fm/s/480c9ee9</a></li>
+<li><a href="https://share.transistor.fm/s/28af285e">https://share.transistor.fm/s/28af285e</a></li>
+<li><a href="https://www.bbc.com/news/articles/cq4gnw481y3mo">https://www.bbc.com/news/articles/cq4gnw481y3mo</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/">https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</a></li>
+<li><a href="https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/">https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</a></li>
+<li><a href="https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html">https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html</a></li>
+</ul>
+
+        </article>
+    
+</main>
+
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "AI Gov, ransomware, and edge control",
+  "description": "Security leaders are warning that AI is colliding with encryption, cyber defense, and geopolitical risk at once. Cryptography experts are pressing for faster preparation as quantum computing and AI raise the stakes for digital trust. At the same time...",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://embracingdigital.org/en/briefs/edw-195/"
+  },
+  "url": "https://embracingdigital.org/en/briefs/edw-195/",
+  "datePublished": "2026-12-07",
+  "inLanguage": "en",
+  "image": "https://embracingdigital.org/en/briefs/edw-195/thumbnail.png",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Darren Pulsipher"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Embracing Digital Transformation",
+    "url": "https://embracingdigital.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://embracingdigital.org/images/logo.png"
+    }
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://embracingdigital.org/en/home/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Embracing Digital This Week",
+      "item": "https://embracingdigital.org/en/briefs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AI Gov, ransomware, and edge control",
+      "item": "https://embracingdigital.org/en/briefs/edw-195/"
+    }
+  ]
+}</script>
+
+<footer id="footer">
+    <div class="footer-content">
+        <p>Copyright &copy; <span id="y"></span> Paidar Productions LLC</p>
+        <p>All rights reserved</p>
+    </div>
+</footer>
+
+<script>
+    // year
+    (function(){ var y=document.getElementById('y'); if(y){ y.textContent = new Date().getFullYear(); } })();
+
+    const nav = document.querySelector('nav#primary-nav');
+    if (nav) {
+        // Dropdowns: tap/click + keyboard
+        document.querySelectorAll('li.dropdown > a').forEach(link => {
+            const li = link.parentElement;
+            const submenu = li.querySelector('.dropdown-menu');
+
+            link.addEventListener('click', (e) => {
+                if (!submenu) return;
+                e.preventDefault();
+
+                // close others
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    if (a !== link) {
+                        a.setAttribute('aria-expanded', 'false');
+                        a.parentElement.classList.remove('open');
+                    }
+                });
+
+                const isOpen = li.classList.toggle('open');
+                link.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            link.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') { e.preventDefault(); submenu?.querySelector('a')?.focus(); }
+                if (e.key === 'Escape')    { li.classList.remove('open'); link.setAttribute('aria-expanded','false'); link.focus(); }
+            });
+        });
+
+        // Close dropdowns on outside click
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('nav')) {
+                document.querySelectorAll('li.dropdown.open > a').forEach(a => {
+                    a.setAttribute('aria-expanded','false');
+                    a.parentElement.classList.remove('open');
+                });
+            }
+        });
+    }
+</script>
+
